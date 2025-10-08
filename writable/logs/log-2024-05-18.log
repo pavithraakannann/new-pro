@@ -1,0 +1,289 @@
+INFO - 2024-05-18 00:04:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 00:04:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-05-18 00:10:21 --> Attempt to read property "id" on null
+in APPPATH/Controllers/front/MainController.php on line 152.
+ 1 APPPATH/Controllers/front/MainController.php(152): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->detailnews()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+WARNING - 2024-05-18 00:22:52 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH/Helpers/custom_helper.php on line 124.
+ 1 APPPATH/Helpers/custom_helper.php(124): strtotime(null)
+ 2 APPPATH/Controllers/front/MainController.php(247): DB_DATE(null)
+ 3 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->calendar_events()
+ 4 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\front\MainController))
+ 5 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+WARNING - 2024-05-18 00:22:52 --> [DEPRECATED] strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in APPPATH/Helpers/custom_helper.php on line 124.
+ 1 APPPATH/Helpers/custom_helper.php(124): strtotime(null)
+ 2 APPPATH/Controllers/front/MainController.php(247): DB_DATE(null)
+ 3 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->calendar_events()
+ 4 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\front\MainController))
+ 5 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2024-05-18 00:28:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 00:42:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 00:49:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 00:49:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 01:25:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 02:09:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 02:09:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 02:09:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 02:09:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-05-18 04:36:43 --> Uncaught CodeIgniter\Format\Exceptions\FormatException: Failed to parse JSON string. Error: Malformed UTF-8 characters, possibly incorrectly encoded in /var/www/html/vendor/codeigniter4/framework/system/Format/JSONFormatter.php:43
+Stack trace:
+#0 /var/www/html/vendor/codeigniter4/framework/system/Format/JSONFormatter.php(43): CodeIgniter\Format\Exceptions\FormatException::forInvalidJSON()
+#1 /var/www/html/vendor/codeigniter4/framework/system/API/ResponseTrait.php(345): CodeIgniter\Format\JSONFormatter->format()
+#2 /var/www/html/vendor/codeigniter4/framework/system/API/ResponseTrait.php(98): CodeIgniter\Debug\ExceptionHandler->format()
+#3 /var/www/html/vendor/codeigniter4/framework/system/Debug/ExceptionHandler.php(81): CodeIgniter\Debug\ExceptionHandler->respond()
+#4 /var/www/html/vendor/codeigniter4/framework/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#5 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#6 {main}
+  thrown
+【Previous Exception】
+CodeIgniter\Exceptions\PageNotFoundException
+Can't find a route for 'get: �'.
+#0 /var/www/html/vendor/codeigniter4/framework/system/CodeIgniter.php(989): CodeIgniter\Exceptions\PageNotFoundException::forPageNotFound()
+#1 /var/www/html/vendor/codeigniter4/framework/system/CodeIgniter.php(370): CodeIgniter\CodeIgniter->display404errors()
+#2 /var/www/html/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#3 {main}
+in SYSTEMPATH/Format/JSONFormatter.php on line 43.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2024-05-18 05:38:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 06:56:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 06:56:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 07:03:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 07:03:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 07:43:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 07:43:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 09:48:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 10:52:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 10:52:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 11:57:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 12:41:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 12:41:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 14:16:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:25:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:25:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:27:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:27:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:27:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:36:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:36:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:36:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:36:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:36:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:37:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:37:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:39:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:39:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:39:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:39:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:39:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 15:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 16:12:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 17:05:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 17:14:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 17:14:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 17:16:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 17:16:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 17:16:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 17:16:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:24:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 18:58:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-05-18 19:18:06 --> unlink(/var/www/html/writable/debugbar/debugbar_1716039771.341775.json): No such file or directory
+in SYSTEMPATH/Debug/Toolbar/Collectors/History.php on line 80.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/Debug/Toolbar/Collectors/History.php(80): unlink()
+ 3 SYSTEMPATH/Debug/Toolbar.php(499): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles()
+ 4 SYSTEMPATH/Debug/Toolbar.php(476): CodeIgniter\Debug\Toolbar->format()
+ 5 APPPATH/Config/Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH/Events/Events.php(154): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH/CodeIgniter.php(442): CodeIgniter\Events\Events::trigger()
+ 8 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2024-05-18 19:21:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-05-18 19:39:12 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:40:16 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:40:20 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:40:23 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2024-05-18 19:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-05-18 19:41:27 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:41:29 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:41:32 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:46:44 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:46:49 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:46:54 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:47:58 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:49:03 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:50:10 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:51:13 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:51:18 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:51:22 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:52:28 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:53:33 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 19:54:38 --> CodeIgniter\BaseModel::paginate(): Argument #3 ($page) must be of type ?int, string given, called in /var/www/html/app/Controllers/front/MainController.php on line 62
+in SYSTEMPATH/BaseModel.php on line 1192.
+ 1 APPPATH/Controllers/front/MainController.php(62): CodeIgniter\BaseModel->paginate()
+ 2 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\front\MainController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-05-18 20:04:59 --> unlink(/var/www/html/writable/debugbar/debugbar_1716042298.800687.json): No such file or directory
+in SYSTEMPATH/Debug/Toolbar/Collectors/History.php on line 80.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/Debug/Toolbar/Collectors/History.php(80): unlink()
+ 3 SYSTEMPATH/Debug/Toolbar.php(499): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles()
+ 4 SYSTEMPATH/Debug/Toolbar.php(476): CodeIgniter\Debug\Toolbar->format()
+ 5 APPPATH/Config/Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH/Events/Events.php(154): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH/CodeIgniter.php(442): CodeIgniter\Events\Events::trigger()
+ 8 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2024-05-18 20:38:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 20:57:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:31:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:31:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:31:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:31:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:32:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:32:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:32:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:33:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:33:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:33:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 21:33:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:12:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:43:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:43:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:43:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:44:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:48:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:48:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:48:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 22:48:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 23:08:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 23:21:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-05-18 23:46:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

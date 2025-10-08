@@ -1,0 +1,337 @@
+INFO - 2025-09-17 02:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-17 02:45:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:45:39 --> Session Login Value: null
+INFO - 2025-09-17 02:45:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-17 02:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-17 02:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:45:46 --> Session Login Value: true
+INFO - 2025-09-17 02:45:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:45:47 --> Session Login Value: true
+INFO - 2025-09-17 02:46:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:46:26 --> Session Login Value: true
+INFO - 2025-09-17 02:47:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:47:01 --> Session Login Value: true
+CRITICAL - 2025-09-17 02:47:01 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 02:47:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:47:09 --> Session Login Value: true
+CRITICAL - 2025-09-17 02:47:09 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 02:49:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:49:25 --> Session Login Value: true
+INFO - 2025-09-17 02:49:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:49:27 --> Session Login Value: true
+INFO - 2025-09-17 02:49:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:49:28 --> Session Login Value: true
+INFO - 2025-09-17 02:50:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-17 02:50:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:50:08 --> Session Login Value: true
+INFO - 2025-09-17 02:50:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:50:15 --> Session Login Value: true
+INFO - 2025-09-17 02:51:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 02:51:31 --> Session Login Value: true
+CRITICAL - 2025-09-17 02:51:31 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:02:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:02:25 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:02:25 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:02:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:02:28 --> Session Login Value: true
+INFO - 2025-09-17 03:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:02:30 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:02:30 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:03:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:03:20 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:03:20 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:03:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:03:22 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:03:22 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:03:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:03:33 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:03:34 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:03:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:03:35 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:03:35 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:03:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:03:57 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:03:57 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('15')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:04:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:04:01 --> Session Login Value: true
+INFO - 2025-09-17 03:04:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:04:03 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:04:03 --> Undefined array key "user_id"
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('13')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:04:10 --> Session Login Value: true
+INFO - 2025-09-17 03:04:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:04:13 --> Session Login Value: true
+INFO - 2025-09-17 03:04:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:04:13 --> Session Login Value: true
+INFO - 2025-09-17 03:04:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:04:16 --> Session Login Value: true
+INFO - 2025-09-17 03:04:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:04:17 --> Session Login Value: true
+INFO - 2025-09-17 03:04:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:04:18 --> Session Login Value: true
+INFO - 2025-09-17 03:07:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:07:22 --> Session Login Value: true
+INFO - 2025-09-17 03:43:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:43:13 --> Session Login Value: true
+INFO - 2025-09-17 03:43:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:43:16 --> Session Login Value: true
+INFO - 2025-09-17 03:43:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:43:17 --> Session Login Value: true
+INFO - 2025-09-17 03:43:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:43:17 --> Session Login Value: true
+INFO - 2025-09-17 03:43:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:43:42 --> Session Login Value: true
+INFO - 2025-09-17 03:43:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:43:45 --> Session Login Value: true
+INFO - 2025-09-17 03:43:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:43:47 --> Session Login Value: true
+INFO - 2025-09-17 03:44:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:44:11 --> Session Login Value: true
+INFO - 2025-09-17 03:44:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:44:14 --> Session Login Value: true
+INFO - 2025-09-17 03:45:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:45:11 --> Session Login Value: true
+INFO - 2025-09-17 03:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:45:27 --> Session Login Value: true
+CRITICAL - 2025-09-17 03:45:27 --> Attempt to read property "user_id" on array
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 80.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('9')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 03:45:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:45:51 --> Session Login Value: true
+INFO - 2025-09-17 03:45:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:45:53 --> Session Login Value: true
+INFO - 2025-09-17 03:45:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:45:54 --> Session Login Value: true
+INFO - 2025-09-17 03:45:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:45:57 --> Session Login Value: true
+INFO - 2025-09-17 03:47:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:47:17 --> Session Login Value: true
+INFO - 2025-09-17 03:47:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:47:19 --> Session Login Value: true
+INFO - 2025-09-17 03:47:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:47:21 --> Session Login Value: true
+INFO - 2025-09-17 03:47:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 03:47:21 --> Session Login Value: true
+INFO - 2025-09-17 07:28:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:28:33 --> Session Login Value: null
+INFO - 2025-09-17 07:28:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-17 07:29:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-17 07:29:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:29:37 --> Session Login Value: true
+INFO - 2025-09-17 07:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:29:39 --> Session Login Value: true
+INFO - 2025-09-17 07:29:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:29:44 --> Session Login Value: true
+INFO - 2025-09-17 07:29:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:29:47 --> Session Login Value: true
+INFO - 2025-09-17 07:29:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:29:49 --> Session Login Value: true
+INFO - 2025-09-17 07:29:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:29:50 --> Session Login Value: true
+INFO - 2025-09-17 07:29:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:29:53 --> Session Login Value: true
+INFO - 2025-09-17 07:31:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:31:51 --> Session Login Value: true
+INFO - 2025-09-17 07:31:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:31:53 --> Session Login Value: true
+INFO - 2025-09-17 07:31:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:31:55 --> Session Login Value: true
+INFO - 2025-09-17 07:34:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:34:37 --> Session Login Value: true
+INFO - 2025-09-17 07:34:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:34:37 --> Session Login Value: true
+INFO - 2025-09-17 07:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:40:40 --> Session Login Value: true
+INFO - 2025-09-17 07:40:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:40:43 --> Session Login Value: true
+INFO - 2025-09-17 07:40:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:40:43 --> Session Login Value: true
+INFO - 2025-09-17 07:40:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:40:47 --> Session Login Value: true
+INFO - 2025-09-17 07:40:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:40:49 --> Session Login Value: true
+INFO - 2025-09-17 07:41:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:41:08 --> Session Login Value: true
+INFO - 2025-09-17 07:41:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:41:08 --> Session Login Value: true
+INFO - 2025-09-17 07:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:41:11 --> Session Login Value: true
+INFO - 2025-09-17 07:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:41:14 --> Session Login Value: true
+INFO - 2025-09-17 07:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:41:16 --> Session Login Value: true
+INFO - 2025-09-17 07:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:41:16 --> Session Login Value: true
+INFO - 2025-09-17 07:45:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:17 --> Session Login Value: true
+INFO - 2025-09-17 07:45:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:19 --> Session Login Value: true
+INFO - 2025-09-17 07:45:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:22 --> Session Login Value: true
+INFO - 2025-09-17 07:45:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:22 --> Session Login Value: true
+INFO - 2025-09-17 07:45:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:25 --> Session Login Value: true
+INFO - 2025-09-17 07:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:27 --> Session Login Value: true
+INFO - 2025-09-17 07:45:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:29 --> Session Login Value: true
+INFO - 2025-09-17 07:45:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:29 --> Session Login Value: true
+INFO - 2025-09-17 07:45:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:42 --> Session Login Value: true
+INFO - 2025-09-17 07:45:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:44 --> Session Login Value: true
+INFO - 2025-09-17 07:45:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:45:47 --> Session Login Value: true
+INFO - 2025-09-17 07:46:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:46:15 --> Session Login Value: true
+INFO - 2025-09-17 07:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:46:18 --> Session Login Value: true
+INFO - 2025-09-17 07:46:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:46:19 --> Session Login Value: true
+INFO - 2025-09-17 07:46:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:46:20 --> Session Login Value: true
+INFO - 2025-09-17 07:46:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:46:25 --> Session Login Value: true
+INFO - 2025-09-17 07:46:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:46:27 --> Session Login Value: true
+INFO - 2025-09-17 07:46:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:46:27 --> Session Login Value: true
+INFO - 2025-09-17 07:46:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:46:51 --> Session Login Value: true
+INFO - 2025-09-17 07:47:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:47:03 --> Session Login Value: true
+INFO - 2025-09-17 07:47:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:47:03 --> Session Login Value: true
+INFO - 2025-09-17 07:47:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:47:06 --> Session Login Value: true
+INFO - 2025-09-17 07:48:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 07:48:08 --> Session Login Value: true
+INFO - 2025-09-17 08:06:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:06:24 --> Session Login Value: true
+INFO - 2025-09-17 08:06:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:06:28 --> Session Login Value: true
+INFO - 2025-09-17 08:06:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:06:32 --> Session Login Value: true
+INFO - 2025-09-17 08:06:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:06:32 --> Session Login Value: true
+INFO - 2025-09-17 08:10:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:10:10 --> Session Login Value: true
+INFO - 2025-09-17 08:10:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:10:13 --> Session Login Value: true
+INFO - 2025-09-17 08:10:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:10:19 --> Session Login Value: true
+INFO - 2025-09-17 08:10:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:10:21 --> Session Login Value: true
+INFO - 2025-09-17 08:10:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:10:55 --> Session Login Value: true
+INFO - 2025-09-17 08:10:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:10:55 --> Session Login Value: true
+INFO - 2025-09-17 08:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:11:04 --> Session Login Value: true
+INFO - 2025-09-17 08:11:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:11:11 --> Session Login Value: true
+INFO - 2025-09-17 08:11:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:11:11 --> Session Login Value: true
+INFO - 2025-09-17 08:25:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:25:44 --> Session Login Value: true
+INFO - 2025-09-17 08:25:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:25:46 --> Session Login Value: true
+INFO - 2025-09-17 08:25:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:25:49 --> Session Login Value: true
+INFO - 2025-09-17 08:32:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-17 08:32:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:32:13 --> Session Login Value: true
+DEBUG - 2025-09-17 08:32:13 --> Session Login Value: true
+CRITICAL - 2025-09-17 08:32:15 --> Profile not found.
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 121.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->edit_profile('14')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-17 08:35:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:35:34 --> Session Login Value: null
+INFO - 2025-09-17 08:35:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-17 08:36:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:25 --> Session Login Value: true
+INFO - 2025-09-17 08:36:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:27 --> Session Login Value: true
+INFO - 2025-09-17 08:36:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:27 --> Session Login Value: true
+INFO - 2025-09-17 08:36:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:29 --> Session Login Value: true
+INFO - 2025-09-17 08:36:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:44 --> Session Login Value: true
+INFO - 2025-09-17 08:36:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:44 --> Session Login Value: true
+INFO - 2025-09-17 08:36:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:48 --> Session Login Value: true
+INFO - 2025-09-17 08:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:53 --> Session Login Value: true
+INFO - 2025-09-17 08:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:36:53 --> Session Login Value: true
+INFO - 2025-09-17 08:37:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:37:04 --> Session Login Value: true
+INFO - 2025-09-17 08:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:37:29 --> Session Login Value: true
+INFO - 2025-09-17 08:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-17 08:37:29 --> Session Login Value: true

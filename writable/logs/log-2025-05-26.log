@@ -1,0 +1,202 @@
+INFO - 2025-05-26 00:45:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:17 --> CSRF token verified.
+INFO - 2025-05-26 00:45:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:23 --> CSRF token verified.
+INFO - 2025-05-26 00:45:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:30 --> CSRF token verified.
+INFO - 2025-05-26 00:45:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-26 00:45:36 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Connection timed out) in /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1886
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1886): fsockopen()
+#2 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1799): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1684): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1578): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/o13m07rhnjm8/public_html/app/Controllers/Home.php(2795): CodeIgniter\Email\Email->send()
+#6 /home/o13m07rhnjm8/public_html/app/Controllers/Home.php(2423): App\Controllers\Home->send_mail()
+#7 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(942): App\Controllers\Home->user_register()
+#8 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+#9 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/o13m07rhnjm8/public_html/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2025-05-26 00:45:36 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-05-26 00:45:36 --> 
+ERROR - 2025-05-26 00:45:36 --> Email error: Unable to send email using SMTP. Your server might not be configured to send mail using this method.<br><pre>Date: Mon, 26 May 2025 00:45:31 -0400
+To: rxaji59@gmail.com
+From: &quot;Matrimonial&quot; &lt;manojkrishnasamy2002@gmail.com&gt;
+Return-Path: &lt;manojkrishnasamy2002@gmail.com&gt;
+Cc: manojkrishnasamy2002@gmail.com
+Subject: =?UTF-8?Q?Registration=20Successful?=
+Reply-To: &lt;manojkrishnasamy2002@gmail.com&gt;
+User-Agent: CodeIgniter
+X-Sender: manojkrishnasamy2002@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;6833f1eb0d24d2.76145094@gmail.com&gt;
+Mime-Version: 1.0
+
+</pre>
+INFO - 2025-05-26 00:45:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:41 --> CSRF token verified.
+INFO - 2025-05-26 00:45:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:46:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:46:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:46:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 00:46:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 01:34:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 02:38:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 02:40:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 02:40:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 02:46:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 03:10:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 03:16:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 03:30:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 03:36:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 05:49:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 06:17:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 06:51:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 07:55:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 08:14:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 08:16:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 09:44:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 09:44:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 09:44:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:06:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:24:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:51:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:51:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:55:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:55:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:55:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:55:44 --> CSRF token verified.
+INFO - 2025-05-26 12:55:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 12:55:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 13:19:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-26 13:21:15 --> Class "App\Models\Events" not found
+in APPPATH/Controllers/front/MainController.php on line 31.
+ 1 SYSTEMPATH/CodeIgniter.php(914): App\Controllers\front\MainController->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-05-26 13:21:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-26 13:21:26 --> Page Not Found
+in APPPATH/Controllers/Home.php on line 96.
+ 1 SYSTEMPATH/CodeIgniter.php(942): App\Controllers\Home->single_blog()
+ 2 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-05-26 13:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 14:54:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 15:38:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 15:39:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 16:21:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:01:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:01:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:01:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:01:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:01:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:01:41 --> CSRF token verified.
+INFO - 2025-05-26 18:01:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-26 18:01:46 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Connection timed out) in /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1886
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1886): fsockopen()
+#2 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1799): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1684): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1578): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/o13m07rhnjm8/public_html/app/Controllers/Home.php(2795): CodeIgniter\Email\Email->send()
+#6 /home/o13m07rhnjm8/public_html/app/Controllers/Home.php(2423): App\Controllers\Home->send_mail()
+#7 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(942): App\Controllers\Home->user_register()
+#8 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+#9 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/o13m07rhnjm8/public_html/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2025-05-26 18:01:46 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-05-26 18:01:46 --> 
+ERROR - 2025-05-26 18:01:46 --> Email error: Unable to send email using SMTP. Your server might not be configured to send mail using this method.<br><pre>Date: Mon, 26 May 2025 18:01:41 -0400
+To: rxaji59@gmail.com
+From: &quot;Matrimonial&quot; &lt;manojkrishnasamy2002@gmail.com&gt;
+Return-Path: &lt;manojkrishnasamy2002@gmail.com&gt;
+Cc: manojkrishnasamy2002@gmail.com
+Subject: =?UTF-8?Q?Registration=20Successful?=
+Reply-To: &lt;manojkrishnasamy2002@gmail.com&gt;
+User-Agent: CodeIgniter
+X-Sender: manojkrishnasamy2002@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;6834e4c54a36b9.09522723@gmail.com&gt;
+Mime-Version: 1.0
+
+</pre>
+INFO - 2025-05-26 18:01:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:02:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:02:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:02:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:02:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:02:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 18:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 19:01:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 19:25:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 20:23:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 21:58:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 21:59:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 21:59:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 21:59:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 21:59:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:00 --> CSRF token verified.
+INFO - 2025-05-26 22:00:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:04 --> CSRF token verified.
+INFO - 2025-05-26 22:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:09 --> CSRF token verified.
+INFO - 2025-05-26 22:00:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-26 22:00:14 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Connection timed out) in /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1886
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1886): fsockopen()
+#2 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1799): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1684): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1578): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/o13m07rhnjm8/public_html/app/Controllers/Home.php(2795): CodeIgniter\Email\Email->send()
+#6 /home/o13m07rhnjm8/public_html/app/Controllers/Home.php(2423): App\Controllers\Home->send_mail()
+#7 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(942): App\Controllers\Home->user_register()
+#8 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+#9 /home/o13m07rhnjm8/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/o13m07rhnjm8/public_html/public/index.php(79): CodeIgniter\CodeIgniter->run()
+#11 {main}
+ERROR - 2025-05-26 22:00:14 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-05-26 22:00:14 --> 
+ERROR - 2025-05-26 22:00:14 --> Email error: Unable to send email using SMTP. Your server might not be configured to send mail using this method.<br><pre>Date: Mon, 26 May 2025 22:00:09 -0400
+To: rxaji59@gmail.com
+From: &quot;Matrimonial&quot; &lt;manojkrishnasamy2002@gmail.com&gt;
+Return-Path: &lt;manojkrishnasamy2002@gmail.com&gt;
+Cc: manojkrishnasamy2002@gmail.com
+Subject: =?UTF-8?Q?Registration=20Successful?=
+Reply-To: &lt;manojkrishnasamy2002@gmail.com&gt;
+User-Agent: CodeIgniter
+X-Sender: manojkrishnasamy2002@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;68351ca971d717.13054645@gmail.com&gt;
+Mime-Version: 1.0
+
+</pre>
+INFO - 2025-05-26 22:00:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:18 --> CSRF token verified.
+INFO - 2025-05-26 22:00:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-26 22:00:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

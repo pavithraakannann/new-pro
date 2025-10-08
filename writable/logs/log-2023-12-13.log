@@ -1,0 +1,334 @@
+ERROR - 2023-12-13 06:14:00 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#4 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\latestxampp\htdocs\thedipaar\app\Controllers\Home.php(95): CodeIgniter\Model->__call('get', Array)
+#6 C:\latestxampp\htdocs\thedipaar\app\Controllers\Home.php(108): App\Controllers\Home->generate_branches()
+#7 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->general_booking()
+#8 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\latestxampp\htdocs\thedipaar\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#3 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\latestxampp\htdocs\thedipaar\app\Controllers\Home.php(95): CodeIgniter\Model->__call('get', Array)
+#5 C:\latestxampp\htdocs\thedipaar\app\Controllers\Home.php(108): App\Controllers\Home->generate_branches()
+#6 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->general_booking()
+#7 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\latestxampp\htdocs\thedipaar\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\...')
+#11 {main}
+CRITICAL - 2023-12-13 06:14:00 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `name`
+FROM `branches`
+WHERE `visibility` = :visibility:', [...], false)
+ 3 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(95): CodeIgniter\Model->__call('get', [])
+ 5 APPPATH\Controllers\Home.php(108): App\Controllers\Home->generate_branches()
+ 6 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->general_booking()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+ERROR - 2023-12-13 06:27:31 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Model.php(264): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\BaseModel.php(662): CodeIgniter\Model->doFirst()
+#6 C:\latestxampp\htdocs\thedipaar\app\Validation\UserRules.php(12): CodeIgniter\BaseModel->first()
+#7 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Validation\Validation.php(311): App\Validation\UserRules->validate_user('admin', 'email,password', Array, NULL, 'password')
+#8 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Validation\Validation.php(197): CodeIgniter\Validation\Validation->processRules('password', 'password', 'admin', Array, Array)
+#9 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Controller.php(152): CodeIgniter\Validation\Validation->run()
+#10 C:\latestxampp\htdocs\thedipaar\app\Controllers\Login.php(33): CodeIgniter\Controller->validate(Array, Array)
+#11 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Login->auth_check()
+#12 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#13 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\latestxampp\htdocs\thedipaar\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#15 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\...')
+#16 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Model.php(264): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\BaseModel.php(662): CodeIgniter\Model->doFirst()
+#5 C:\latestxampp\htdocs\thedipaar\app\Validation\UserRules.php(12): CodeIgniter\BaseModel->first()
+#6 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Validation\Validation.php(311): App\Validation\UserRules->validate_user('admin', 'email,password', Array, NULL, 'password')
+#7 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Validation\Validation.php(197): CodeIgniter\Validation\Validation->processRules('password', 'password', 'admin', Array, Array)
+#8 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Controller.php(152): CodeIgniter\Validation\Validation->run()
+#9 C:\latestxampp\htdocs\thedipaar\app\Controllers\Login.php(33): CodeIgniter\Controller->validate(Array, Array)
+#10 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Login->auth_check()
+#11 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#12 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\latestxampp\htdocs\thedipaar\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#14 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\...')
+#15 {main}
+CRITICAL - 2023-12-13 06:27:31 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(264): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(662): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Validation\UserRules.php(12): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\Validation\Validation.php(311): App\Validation\UserRules->validate_user('admin', 'email,password', [...], null, 'password')
+ 7 SYSTEMPATH\Validation\Validation.php(197): CodeIgniter\Validation\Validation->processRules('password', 'password', 'admin', [...], [...])
+ 8 SYSTEMPATH\Controller.php(152): CodeIgniter\Validation\Validation->run()
+ 9 APPPATH\Controllers\Login.php(33): CodeIgniter\Controller->validate([...], [...])
+10 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Login->auth_check()
+11 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+12 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+ERROR - 2023-12-13 06:28:41 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Model.php(264): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\BaseModel.php(662): CodeIgniter\Model->doFirst()
+#6 C:\latestxampp\htdocs\thedipaar\app\Validation\UserRules.php(12): CodeIgniter\BaseModel->first()
+#7 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Validation\Validation.php(311): App\Validation\UserRules->validate_user('admin', 'email,password', Array, NULL, 'password')
+#8 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Validation\Validation.php(197): CodeIgniter\Validation\Validation->processRules('password', 'password', 'admin', Array, Array)
+#9 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Controller.php(152): CodeIgniter\Validation\Validation->run()
+#10 C:\latestxampp\htdocs\thedipaar\app\Controllers\Login.php(33): CodeIgniter\Controller->validate(Array, Array)
+#11 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Login->auth_check()
+#12 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#13 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\latestxampp\htdocs\thedipaar\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#15 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\...')
+#16 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Model.php(264): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\BaseModel.php(662): CodeIgniter\Model->doFirst()
+#5 C:\latestxampp\htdocs\thedipaar\app\Validation\UserRules.php(12): CodeIgniter\BaseModel->first()
+#6 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Validation\Validation.php(311): App\Validation\UserRules->validate_user('admin', 'email,password', Array, NULL, 'password')
+#7 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Validation\Validation.php(197): CodeIgniter\Validation\Validation->processRules('password', 'password', 'admin', Array, Array)
+#8 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Controller.php(152): CodeIgniter\Validation\Validation->run()
+#9 C:\latestxampp\htdocs\thedipaar\app\Controllers\Login.php(33): CodeIgniter\Controller->validate(Array, Array)
+#10 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Login->auth_check()
+#11 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#12 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\latestxampp\htdocs\thedipaar\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#14 C:\latestxampp\htdocs\thedipaar\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\...')
+#15 {main}
+CRITICAL - 2023-12-13 06:28:41 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(264): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(662): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Validation\UserRules.php(12): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\Validation\Validation.php(311): App\Validation\UserRules->validate_user('admin', 'email,password', [...], null, 'password')
+ 7 SYSTEMPATH\Validation\Validation.php(197): CodeIgniter\Validation\Validation->processRules('password', 'password', 'admin', [...], [...])
+ 8 SYSTEMPATH\Controller.php(152): CodeIgniter\Validation\Validation->run()
+ 9 APPPATH\Controllers\Login.php(33): CodeIgniter\Controller->validate([...], [...])
+10 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Login->auth_check()
+11 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+12 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 12:06:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:07:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:07:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:07:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:16:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:16:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:21:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:22:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:22:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:22:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:22:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:32:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:32:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:32:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:32:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:33:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:33:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:33:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:35:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:35:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:35:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 12:35:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:02:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:02:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:02:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:04:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:05:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:05:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:05:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:05:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:08:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 13:22:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 15:28:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 15:28:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 15:28:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 15:28:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 15:29:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 15:35:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:14:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:14:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:15:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:15:43 --> Undefined variable $Options
+in APPPATH\Views\admin\all-master\departments.php on line 53.
+ 1 APPPATH\Views\admin\all-master\departments.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Options', 'C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php', 53)
+ 2 SYSTEMPATH\View\View.php(228): include('C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php')
+ 3 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/all-master/departments', [], true)
+ 5 APPPATH\Controllers\admin\master\directory.php(33): view('admin/all-master/departments', [...])
+ 6 APPPATH\Controllers\admin\master\directory.php(17): App\Controllers\admin\master\directory->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\directory->index()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\directory))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 16:19:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:19:15 --> Constant expression contains invalid operations
+in APPPATH\Models\Directory.php on line 17.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2023-12-13 16:20:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:20:56 --> Undefined variable $Options
+in APPPATH\Views\admin\all-master\departments.php on line 53.
+ 1 APPPATH\Views\admin\all-master\departments.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Options', 'C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php', 53)
+ 2 SYSTEMPATH\View\View.php(228): include('C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php')
+ 3 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/all-master/departments', [], true)
+ 5 APPPATH\Controllers\admin\master\directory.php(33): view('admin/all-master/departments', [...])
+ 6 APPPATH\Controllers\admin\master\directory.php(17): App\Controllers\admin\master\directory->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\directory->index()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\directory))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 16:29:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:29:23 --> Undefined variable $Options
+in APPPATH\Views\admin\all-master\departments.php on line 53.
+ 1 APPPATH\Views\admin\all-master\departments.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Options', 'C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php', 53)
+ 2 SYSTEMPATH\View\View.php(228): include('C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php')
+ 3 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/all-master/departments', [], true)
+ 5 APPPATH\Controllers\admin\master\directory.php(33): view('admin/all-master/departments', [...])
+ 6 APPPATH\Controllers\admin\master\directory.php(17): App\Controllers\admin\master\directory->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\directory->index()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\directory))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 16:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:50:39 --> Undefined variable $Options
+in APPPATH\Views\admin\all-master\departments.php on line 53.
+ 1 APPPATH\Views\admin\all-master\departments.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Options', 'C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php', 53)
+ 2 SYSTEMPATH\View\View.php(228): include('C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php')
+ 3 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/all-master/departments', [], true)
+ 5 APPPATH\Controllers\admin\master\directory.php(33): view('admin/all-master/departments', [...])
+ 6 APPPATH\Controllers\admin\master\directory.php(17): App\Controllers\admin\master\directory->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\directory->index()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\directory))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 16:51:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:51:15 --> Undefined variable $Options
+in APPPATH\Views\admin\all-master\departments.php on line 53.
+ 1 APPPATH\Views\admin\all-master\departments.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Options', 'C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php', 53)
+ 2 SYSTEMPATH\View\View.php(228): include('C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php')
+ 3 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/all-master/departments', [], true)
+ 5 APPPATH\Controllers\admin\master\directory.php(33): view('admin/all-master/departments', [...])
+ 6 APPPATH\Controllers\admin\master\directory.php(17): App\Controllers\admin\master\directory->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\directory->index()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\directory))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 16:51:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:51:40 --> Undefined variable $Options
+in APPPATH\Views\admin\all-master\departments.php on line 53.
+ 1 APPPATH\Views\admin\all-master\departments.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Options', 'C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php', 53)
+ 2 SYSTEMPATH\View\View.php(228): include('C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\departments.php')
+ 3 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/all-master/departments', [], true)
+ 5 APPPATH\Controllers\admin\master\directory.php(33): view('admin/all-master/departments', [...])
+ 6 APPPATH\Controllers\admin\master\directory.php(17): App\Controllers\admin\master\directory->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\directory->index()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\directory))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 16:52:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:52:23 --> Undefined property: stdClass::$name
+in APPPATH\Views\admin\all-master\directory.php on line 103.
+ 1 APPPATH\Views\admin\all-master\directory.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$name', 'C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\directory.php', 103)
+ 2 SYSTEMPATH\View\View.php(228): include('C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\directory.php')
+ 3 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/all-master/directory', [], true)
+ 5 APPPATH\Controllers\admin\master\directory.php(33): view('admin/all-master/directory', [...])
+ 6 APPPATH\Controllers\admin\master\directory.php(17): App\Controllers\admin\master\directory->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\directory->index()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\directory))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 16:53:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-12-13 16:53:05 --> Undefined variable $Options
+in APPPATH\Views\admin\all-master\directory.php on line 147.
+ 1 APPPATH\Views\admin\all-master\directory.php(147): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Options', 'C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\directory.php', 147)
+ 2 SYSTEMPATH\View\View.php(228): include('C:\\latestxampp\\htdocs\\thedipaar\\app\\Views\\admin\\all-master\\directory.php')
+ 3 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/all-master/directory', [], true)
+ 5 APPPATH\Controllers\admin\master\directory.php(33): view('admin/all-master/directory', [...])
+ 6 APPPATH\Controllers\admin\master\directory.php(17): App\Controllers\admin\master\directory->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\directory->index()
+ 8 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\directory))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\latestxampp\\htdocs\\thedipaar\\public\\index.php')
+INFO - 2023-12-13 16:53:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:57:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:58:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:58:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:58:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:58:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:58:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:58:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:58:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 16:58:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 17:23:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 17:25:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 17:26:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 17:33:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 17:35:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-12-13 17:56:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

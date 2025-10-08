@@ -1,0 +1,44 @@
+[11-Feb-2025 01:35:25 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/enquiries.php on line 10
+[11-Feb-2025 01:37:13 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/enquiries.php on line 10
+[11-Feb-2025 01:37:18 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/enquiries.php on line 10
+[11-Feb-2025 04:14:53 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\Enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/Enquiries.php on line 10
+[11-Feb-2025 04:15:44 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\Enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/Enquiries.php on line 10
+[11-Feb-2025 04:18:30 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\Enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/Enquiries.php on line 10
+[11-Feb-2025 04:21:12 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\Enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/Enquiries.php on line 10
+[11-Feb-2025 04:28:35 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\Enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/Enquiries.php on line 10
+[11-Feb-2025 04:28:50 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\Enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/Enquiries.php on line 10
+[11-Feb-2025 04:30:05 America/Toronto] PHP Fatal error:  Cannot declare class App\Controllers\API\admin\Enquiries because the name is already in use in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/Enquiries.php on line 10
+[12-Feb-2025 05:27:25 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[12-Feb-2025 05:27:33 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[12-Feb-2025 05:27:47 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[12-Feb-2025 05:27:48 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[12-Feb-2025 05:27:57 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[12-Feb-2025 05:28:12 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[12-Feb-2025 05:28:27 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[12-Feb-2025 05:28:38 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[12-Feb-2025 05:30:40 America/Toronto] PHP Fatal error:  Cannot redeclare Config\Filters::$globals in /home/o13m07rhnjm8/public_html/app/Config/Filters.php on line 58
+[23-Jun-2025 06:28:58 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:29:45 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:29:51 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:29:58 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:29:58 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:29:59 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:29:59 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:30:10 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:30:10 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:30:10 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:30:10 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:30:10 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:30:15 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:30:26 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[23-Jun-2025 06:30:26 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[24-Jun-2025 03:01:08 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[24-Jun-2025 03:07:27 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[24-Jun-2025 03:07:32 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[24-Jun-2025 03:07:33 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[24-Jun-2025 03:07:37 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[25-Jun-2025 01:10:55 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[25-Jun-2025 01:10:59 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[25-Jun-2025 01:11:01 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[25-Jun-2025 01:11:01 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233
+[25-Jun-2025 01:11:06 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/o13m07rhnjm8/public_html/app/Controllers/API/admin/cms/project.php on line 233

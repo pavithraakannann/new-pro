@@ -1,0 +1,7 @@
+__ci_last_regenerate|i:1754471214;_ci_previous_url|s:38:"http://localhost:8080/auth/login/check";warn|s:369:"<!-- DEBUG-VIEW START 1 APPPATH\Views\layout\admin\components\alert-row.php -->
+    <div class="flex flex-row items-center justify-center rounded  text-black px-3 ">
+        <span class=" text-center">The email field is required. | The password field is required.</span>
+    </div>
+
+<!-- DEBUG-VIEW ENDED 1 APPPATH\Views\layout\admin\components\alert-row.php -->
+";__ci_vars|a:1:{s:4:"warn";s:3:"new";}

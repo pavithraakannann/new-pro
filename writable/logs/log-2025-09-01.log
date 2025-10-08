@@ -1,0 +1,170 @@
+INFO - 2025-09-01 02:13:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 02:13:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-01 02:13:46 --> Undefined variable $totalTime
+in SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php on line 46.
+ 1 SYSTEMPATH\Debug\Toolbar\Views\toolbar.tpl.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $totalTime', 'C:\\xampp\\htdocs\\new-pro\\vendor\\codeigniter4\\framework\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php', 46)
+ 2 SYSTEMPATH\Debug\Toolbar.php(513): include('C:\\xampp\\htdocs\\new-pro\\vendor\\codeigniter4\\framework\\system\\Debug\\Toolbar\\Views\\toolbar.tpl.php')
+ 3 SYSTEMPATH\Debug\Toolbar.php(476): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 4 APPPATH\Config\Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 5 SYSTEMPATH\Events\Events.php(154): CodeIgniter\Events\Events::Config\{closure}()
+ 6 SYSTEMPATH\CodeIgniter.php(442): CodeIgniter\Events\Events::trigger('pre_system')
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-09-01 03:46:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:46:29 --> Session Login Value: null
+INFO - 2025-09-01 03:46:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 03:46:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 03:46:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:46:35 --> Session Login Value: true
+INFO - 2025-09-01 03:46:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:46:36 --> Session Login Value: true
+INFO - 2025-09-01 03:47:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:47:00 --> Session Login Value: true
+INFO - 2025-09-01 03:47:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:47:00 --> Session Login Value: true
+INFO - 2025-09-01 03:47:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:47:03 --> Session Login Value: true
+INFO - 2025-09-01 03:49:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:49:33 --> Session Login Value: true
+INFO - 2025-09-01 03:49:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:49:34 --> Session Login Value: true
+INFO - 2025-09-01 03:49:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:49:39 --> Session Login Value: true
+INFO - 2025-09-01 03:55:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:55:59 --> Session Login Value: true
+INFO - 2025-09-01 03:57:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:57:00 --> Session Login Value: true
+INFO - 2025-09-01 03:58:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 03:58:14 --> Session Login Value: true
+INFO - 2025-09-01 04:01:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:01:36 --> Session Login Value: true
+INFO - 2025-09-01 04:03:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:03:06 --> Session Login Value: true
+INFO - 2025-09-01 04:03:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:03:53 --> Session Login Value: true
+INFO - 2025-09-01 04:04:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:04:53 --> Session Login Value: true
+INFO - 2025-09-01 04:06:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:06:30 --> Session Login Value: true
+INFO - 2025-09-01 04:07:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:07:36 --> Session Login Value: true
+INFO - 2025-09-01 04:08:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:08:57 --> Session Login Value: true
+INFO - 2025-09-01 04:40:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:40:04 --> Session Login Value: true
+INFO - 2025-09-01 04:44:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:44:31 --> Session Login Value: true
+INFO - 2025-09-01 04:44:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:44:48 --> Session Login Value: true
+INFO - 2025-09-01 04:48:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:48:21 --> Session Login Value: true
+INFO - 2025-09-01 04:48:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:48:38 --> Session Login Value: true
+INFO - 2025-09-01 04:48:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:48:53 --> Session Login Value: true
+INFO - 2025-09-01 04:48:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:48:56 --> Session Login Value: true
+INFO - 2025-09-01 04:49:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:49:08 --> Session Login Value: true
+INFO - 2025-09-01 04:49:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:49:24 --> Session Login Value: true
+INFO - 2025-09-01 04:49:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:49:45 --> Session Login Value: true
+INFO - 2025-09-01 04:49:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:49:57 --> Session Login Value: true
+INFO - 2025-09-01 04:50:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:50:09 --> Session Login Value: true
+INFO - 2025-09-01 04:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:50:36 --> Session Login Value: true
+INFO - 2025-09-01 04:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 04:50:54 --> Session Login Value: true
+INFO - 2025-09-01 04:54:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:51:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:51:40 --> CSRF token verified.
+INFO - 2025-09-01 05:51:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:51:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 05:51:41 --> Mutual connections for user 8: Array
+(
+)
+
+DEBUG - 2025-09-01 05:51:41 --> Excluding profiles: Array
+(
+    [0] => 2
+    [1] => 4
+    [2] => 5
+    [3] => 8
+)
+
+DEBUG - 2025-09-01 05:51:41 --> Total available profiles before filtering: 3
+DEBUG - 2025-09-01 05:51:41 --> Showing 0 profiles after filtering
+INFO - 2025-09-01 05:51:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:51:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:52:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:52:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:52:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:56:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:57:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:57:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:57:51 --> CSRF token verified.
+INFO - 2025-09-01 05:57:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 05:57:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:00:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:00:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:00:51 --> CSRF token verified.
+INFO - 2025-09-01 06:00:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:00:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:08:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:16:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:16:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:16:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:18:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:21:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:21:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:21:57 --> CSRF token verified.
+INFO - 2025-09-01 06:21:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:21:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:22:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:22:42 --> CSRF token verified.
+INFO - 2025-09-01 06:22:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:22:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:22:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:22:57 --> CSRF token verified.
+INFO - 2025-09-01 06:22:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 06:22:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:06:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:12:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:14:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:14:46 --> CSRF token verified.
+INFO - 2025-09-01 07:14:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:14:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:22:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 07:22:09 --> Session Login Value: null
+INFO - 2025-09-01 07:22:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:22:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:22:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 07:22:18 --> Session Login Value: true
+INFO - 2025-09-01 07:22:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 07:22:19 --> Session Login Value: true
+INFO - 2025-09-01 07:26:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:26:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:32:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:43:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-09-01 07:43:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-01 07:43:30 --> Raw profiles query count: 13
+DEBUG - 2025-09-01 07:43:30 --> Profile visibility counts: {"Pending":7,"Accepted":6}
+DEBUG - 2025-09-01 07:43:30 --> Found 13 profiles in database
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 13 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755691261_3f82250830cc3b66fd22.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 12 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690572_a268866169f3c8e7c193.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 11 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690013_7121a9800dbc139c1791.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 10 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 9 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755688289_0537cc439fe6236d98f1.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 8 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 7 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755171007_b50953657d878ca10cf7.png"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 6 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 5 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754477072_ff9bab49e143ab8742a3.png"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 4 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754470379_a52b22cced24c0e41157.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 3 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 2 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403588_59a623aa8b46532d41cf.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Checking image paths for profile ID 1 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg"]
+DEBUG - 2025-09-01 07:43:30 --> Total valid profiles with images: 0
+INFO - 2025-09-01 07:43:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,441 @@
+INFO - 2025-08-09 06:42:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-09 06:42:00 --> view_profile called with ID: 4
+DEBUG - 2025-08-09 06:42:00 --> Session data: Array
+(
+    [__ci_last_regenerate] => 1754721720
+)
+
+DEBUG - 2025-08-09 06:42:00 --> View data: Array
+(
+    [session] => CodeIgniter\Session\Session Object
+        (
+            [driver:protected] => CodeIgniter\Session\Handlers\FileHandler Object
+                (
+                    [fingerprint:protected] => d41d8cd98f00b204e9800998ecf8427e
+                    [lock:protected] => 
+                    [cookiePrefix:protected] => 
+                    [cookieDomain:protected] => 
+                    [cookiePath:protected] => /
+                    [cookieSecure:protected] => 
+                    [cookieName:protected] => ci_session
+                    [matchIP:protected] => 
+                    [sessionID:protected] => j6g1dhfq5hkfgn5ghn63q77q3ojirl5d
+                    [savePath:protected] => C:\xampp\htdocs\new-pro\writable\session
+                    [ipAddress:protected] => ::1
+                    [logger:protected] => CodeIgniter\Log\Logger Object
+                        (
+                            [logLevels:protected] => Array
+                                (
+                                    [emergency] => 1
+                                    [alert] => 2
+                                    [critical] => 3
+                                    [error] => 4
+                                    [warning] => 5
+                                    [notice] => 6
+                                    [info] => 7
+                                    [debug] => 8
+                                )
+
+                            [loggableLevels:protected] => Array
+                                (
+                                    [0] => emergency
+                                    [1] => alert
+                                    [2] => critical
+                                    [3] => error
+                                    [4] => warning
+                                    [5] => notice
+                                    [6] => info
+                                    [7] => debug
+                                    [8] => 
+                                )
+
+                            [filePermissions:protected] => 420
+                            [dateFormat:protected] => Y-m-d H:i:s
+                            [fileExt:protected] => 
+                            [handlers:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                        (
+                                            [handles:protected] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [dateFormat:protected] => Y-m-d H:i:s
+                                            [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                            [fileExtension:protected] => log
+                                            [filePermissions:protected] => 420
+                                        )
+
+                                )
+
+                            [handlerConfig:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                        (
+                                            [handles] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [fileExtension] => 
+                                            [filePermissions] => 420
+                                            [path] => 
+                                        )
+
+                                )
+
+                            [logCache] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [level] => info
+                                            [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => view_profile called with ID: 4
+                                        )
+
+                                    [2] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1754721720
+)
+
+                                        )
+
+                                )
+
+                            [cacheLogs:protected] => 1
+                        )
+
+                    [fileHandle:protected] => Resource id #137
+                    [filePath:protected] => C:\xampp\htdocs\new-pro\writable\session/ci_session
+                    [fileNew:protected] => 1
+                    [sessionIDRegex:protected] => [0-9a-v]{32}
+                )
+
+            [sessionDriverName:protected] => 
+            [sessionCookieName:protected] => ci_session
+            [sessionExpiration:protected] => 7200
+            [sessionSavePath:protected] => 
+            [sessionMatchIP:protected] => 
+            [sessionTimeToUpdate:protected] => 300
+            [sessionRegenerateDestroy:protected] => 
+            [cookie:protected] => CodeIgniter\Cookie\Cookie Object
+                (
+                    [prefix:protected] => 
+                    [name:protected] => ci_session
+                    [value:protected] => 
+                    [expires:protected] => 1754728920
+                    [path:protected] => /
+                    [domain:protected] => 
+                    [secure:protected] => 
+                    [httponly:protected] => 1
+                    [samesite:protected] => Lax
+                    [raw:protected] => 
+                )
+
+            [cookieDomain:protected] => 
+            [cookiePath:protected] => /
+            [cookieSecure:protected] => 
+            [cookieSameSite:protected] => lax
+            [sidRegexp:protected] => [0-9a-v]{32}
+            [config:protected] => Config\Session Object
+                (
+                    [driver] => CodeIgniter\Session\Handlers\FileHandler
+                    [cookieName] => ci_session
+                    [expiration] => 7200
+                    [savePath] => C:\xampp\htdocs\new-pro\writable\session
+                    [matchIP] => 
+                    [timeToUpdate] => 300
+                    [regenerateDestroy] => 
+                    [DBGroup] => 
+                )
+
+            [logger:protected] => CodeIgniter\Log\Logger Object
+                (
+                    [logLevels:protected] => Array
+                        (
+                            [emergency] => 1
+                            [alert] => 2
+                            [critical] => 3
+                            [error] => 4
+                            [warning] => 5
+                            [notice] => 6
+                            [info] => 7
+                            [debug] => 8
+                        )
+
+                    [loggableLevels:protected] => Array
+                        (
+                            [0] => emergency
+                            [1] => alert
+                            [2] => critical
+                            [3] => error
+                            [4] => warning
+                            [5] => notice
+                            [6] => info
+                            [7] => debug
+                            [8] => 
+                        )
+
+                    [filePermissions:protected] => 420
+                    [dateFormat:protected] => Y-m-d H:i:s
+                    [fileExt:protected] => 
+                    [handlers:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                (
+                                    [handles:protected] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [dateFormat:protected] => Y-m-d H:i:s
+                                    [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                    [fileExtension:protected] => log
+                                    [filePermissions:protected] => 420
+                                )
+
+                        )
+
+                    [handlerConfig:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                (
+                                    [handles] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [fileExtension] => 
+                                    [filePermissions] => 420
+                                    [path] => 
+                                )
+
+                        )
+
+                    [logCache] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [level] => info
+                                    [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                )
+
+                            [1] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => view_profile called with ID: 4
+                                )
+
+                            [2] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1754721720
+)
+
+                                )
+
+                        )
+
+                    [cacheLogs:protected] => 1
+                )
+
+        )
+
+    [uri] => CodeIgniter\HTTP\SiteURI Object
+        (
+            [uriString:protected] => 
+            [baseURL:CodeIgniter\HTTP\URI:private] => 
+            [segments:protected] => Array
+                (
+                    [0] => view_profile
+                    [1] => 4
+                )
+
+            [scheme:protected] => http
+            [user:protected] => 
+            [password:protected] => 
+            [host:protected] => localhost
+            [port:protected] => 
+            [path:protected] => /new-pro/public/view_profile/4
+            [fragment:protected] => 
+            [query:protected] => Array
+                (
+                )
+
+            [defaultPorts:protected] => Array
+                (
+                    [http] => 80
+                    [https] => 443
+                    [ftp] => 21
+                    [sftp] => 22
+                )
+
+            [showPassword:protected] => 
+            [silent:protected] => 
+            [rawQueryString:protected] => 
+            [baseURL:CodeIgniter\HTTP\SiteURI:private] => CodeIgniter\HTTP\URI Object
+                (
+                    [uriString:protected] => 
+                    [baseURL:CodeIgniter\HTTP\URI:private] => 
+                    [segments:protected] => Array
+                        (
+                            [0] => new-pro
+                            [1] => public
+                        )
+
+                    [scheme:protected] => http
+                    [user:protected] => 
+                    [password:protected] => 
+                    [host:protected] => localhost
+                    [port:protected] => 
+                    [path:protected] => /new-pro/public/
+                    [fragment:protected] => 
+                    [query:protected] => Array
+                        (
+                        )
+
+                    [defaultPorts:protected] => Array
+                        (
+                            [http] => 80
+                            [https] => 443
+                            [ftp] => 21
+                            [sftp] => 22
+                        )
+
+                    [showPassword:protected] => 
+                    [silent:protected] => 
+                    [rawQueryString:protected] => 
+                )
+
+            [basePathWithoutIndexPage:CodeIgniter\HTTP\SiteURI:private] => /new-pro/public/
+            [indexPage:CodeIgniter\HTTP\SiteURI:private] => 
+            [baseSegments:CodeIgniter\HTTP\SiteURI:private] => Array
+                (
+                    [0] => new-pro
+                    [1] => public
+                )
+
+            [routePath:CodeIgniter\HTTP\SiteURI:private] => view_profile/4
+        )
+
+    [title] => View Profile
+    [user_id] => 
+    [username] => 
+    [profile] => stdClass Object
+        (
+            [id] => 4
+            [user_id] => 4
+            [matrimony_id] => DIJS: 4
+            [name] => 
+            [fathername] => demo
+            [mothername] => demo
+            [mothername1] => 
+            [email] => kavithad767@gmail.com
+            [mobileno] => 7695894694
+            [gender] => Female
+            [education] => Bachelor Degree
+            [city] => Chennai
+            [password] => 
+            [placeofbirth] => 
+            [hours] => 0
+            [mintues] => 0
+            [shift] => 
+            [rasi] => Kanni (Virgo)
+            [nachatiram] => meenam
+            [cast] => Vanniakula Kshatriya
+            [gowthram] => siva 
+            [skincolor] => 
+            [feet] => 5
+            [cm] => 4
+            [weight] => 56
+            [bloodgroup] => b+
+            [religion] => Hindu
+            [mothertongue] => tamil
+            [materialstatus] => Newly Married
+            [willing] => 
+            [languagespeak] => 
+            [languagewrite] => 
+            [fatheroccupation] => demo
+            [fatherlocation] => 
+            [motheroccupation] => demo
+            [motherlocation] => 
+            [brothername] => 
+            [brotheroccupation] => 
+            [brotherlocation] => 
+            [sistername] => 
+            [sisteroccupation] => 
+            [sisterlocation] => 
+            [created_on] => 2025-08-06 08:52:59
+            [updated_on] => 2025-08-06 10:41:55
+            [age] => 23
+            [address] => chennai
+            [image] => 1754470379_a52b22cced24c0e41157.jpg
+            [visibility] => Accepted
+            [fathername1] => 
+            [sub_caste] => vc  cvb
+            [asset] => 
+            [assetdetail] => 
+            [familytype] => Joint Family
+            [first_name] => kavitha
+            [last_name] => dhandapani
+            [country] => 
+            [state] => 
+            [citizenship] => demo 
+            [physcial_status] => 
+            [dob] => 2002-04-21
+            [education_detail] => bsc
+            [employed_in] => Private
+            [number_of_brothers] => 0
+            [number_of_sisters] => 0
+            [occupation] =>  developer
+            [company_business] => optimista
+            [annual_income] => 350000
+            [namaz_frequency] => 
+            [church_attendance] => 
+            [upload_jadhagam] => 1754470379_fd96e266b70bd4557bef.png
+            [upload_navamsam_kattam] => 1754470379_07d29e3b386385f82163.png
+        )
+
+    [userProfileId] => 
+    [hasProfile] => 
+)
+

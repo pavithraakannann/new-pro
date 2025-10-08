@@ -1,0 +1,297 @@
+INFO - 2025-08-26 04:07:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:07:38 --> Session Login Value: null
+INFO - 2025-08-26 04:07:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-26 04:08:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-26 04:08:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:08:53 --> Session Login Value: true
+INFO - 2025-08-26 04:08:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:08:55 --> Session Login Value: true
+INFO - 2025-08-26 04:09:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:09:00 --> Session Login Value: true
+WARNING - 2025-08-26 04:09:01 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:09:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:09:03 --> Session Login Value: true
+WARNING - 2025-08-26 04:09:03 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:09:03 --> Undefined property: stdClass::$banner_sub_heading
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('47')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:09:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:09:46 --> Session Login Value: true
+WARNING - 2025-08-26 04:09:46 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:09:46 --> Undefined property: stdClass::$banner_sub_heading
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('47')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:10:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:10:13 --> Session Login Value: true
+WARNING - 2025-08-26 04:10:13 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:10:14 --> Undefined property: stdClass::$banner_sub_heading
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('47')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:10:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:10:24 --> Session Login Value: true
+WARNING - 2025-08-26 04:10:24 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:10:24 --> Undefined property: stdClass::$banner_image
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('47')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:11:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:11:01 --> Session Login Value: true
+WARNING - 2025-08-26 04:11:01 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:11:01 --> Undefined property: stdClass::$intro_heading
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('47')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:11:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:11:49 --> Session Login Value: true
+WARNING - 2025-08-26 04:11:49 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:11:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:11:51 --> Session Login Value: true
+WARNING - 2025-08-26 04:11:51 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:12:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:12:20 --> Session Login Value: true
+WARNING - 2025-08-26 04:12:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:12:20 --> Undefined property: stdClass::$intro_heading
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('47')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:12:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:12:36 --> Raw profiles query count: 13
+DEBUG - 2025-08-26 04:12:36 --> Profile visibility counts: {"Pending":7,"Accepted":6}
+DEBUG - 2025-08-26 04:12:36 --> Found 13 profiles in database
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 13 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755691261_3f82250830cc3b66fd22.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 12 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690572_a268866169f3c8e7c193.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 11 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690013_7121a9800dbc139c1791.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 10 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 9 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755688289_0537cc439fe6236d98f1.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 8 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 7 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755171007_b50953657d878ca10cf7.png"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 6 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 5 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754477072_ff9bab49e143ab8742a3.png"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 4 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754470379_a52b22cced24c0e41157.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 3 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 2 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403588_59a623aa8b46532d41cf.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Checking image paths for profile ID 1 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg"]
+DEBUG - 2025-08-26 04:12:36 --> Total valid profiles with images: 0
+INFO - 2025-08-26 04:12:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-26 04:12:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:12:50 --> Session Login Value: true
+WARNING - 2025-08-26 04:12:50 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:12:50 --> Undefined property: stdClass::$intro_heading
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('45')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:12:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:12:53 --> Session Login Value: true
+WARNING - 2025-08-26 04:12:53 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:12:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:12:55 --> Session Login Value: true
+WARNING - 2025-08-26 04:12:55 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:13:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:13:04 --> Session Login Value: true
+WARNING - 2025-08-26 04:13:04 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:13:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:13:10 --> Session Login Value: true
+WARNING - 2025-08-26 04:13:10 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:13:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:13:14 --> Session Login Value: true
+WARNING - 2025-08-26 04:13:14 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:13:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:13:40 --> Session Login Value: true
+WARNING - 2025-08-26 04:13:40 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:13:41 --> Undefined property: stdClass::$intro_heading
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('45')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:14:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:14:18 --> Session Login Value: true
+WARNING - 2025-08-26 04:14:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-26 04:14:18 --> Undefined property: stdClass::$gallery_sub_heading
+in APPPATH\Controllers\admin\cms\projects.php on line 77.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\cms\projects->view('45')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\cms\projects))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:14:44 --> Session Login Value: true
+WARNING - 2025-08-26 04:14:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:14:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:14:56 --> Session Login Value: true
+WARNING - 2025-08-26 04:14:56 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:15:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:15:00 --> Session Login Value: true
+WARNING - 2025-08-26 04:15:00 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:15:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:15:18 --> Session Login Value: true
+WARNING - 2025-08-26 04:15:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:15:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:15:20 --> Session Login Value: true
+WARNING - 2025-08-26 04:15:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:15:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:15:44 --> Session Login Value: true
+WARNING - 2025-08-26 04:15:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:15:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:15:50 --> Session Login Value: true
+WARNING - 2025-08-26 04:15:50 --> [DEPRECATED] Creation of dynamic property App\Controllers\admin\cms\projects::$GALLERY_PATH is deprecated in APPPATH\Controllers\admin\cms\projects.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(914): App\Controllers\admin\cms\projects->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(493): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-08-26 04:18:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:18:37 --> Session Login Value: true
+INFO - 2025-08-26 04:18:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:18:39 --> Session Login Value: true
+INFO - 2025-08-26 04:18:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:18:56 --> Session Login Value: true
+INFO - 2025-08-26 04:20:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:20:13 --> Session Login Value: true
+INFO - 2025-08-26 04:20:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:20:20 --> Session Login Value: true
+INFO - 2025-08-26 04:20:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:20:36 --> Session Login Value: true
+INFO - 2025-08-26 04:45:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-26 04:45:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-26 04:45:35 --> Raw profiles query count: 13
+DEBUG - 2025-08-26 04:45:35 --> Raw profiles query count: 13
+DEBUG - 2025-08-26 04:45:35 --> Profile visibility counts: {"Pending":7,"Accepted":6}
+DEBUG - 2025-08-26 04:45:35 --> Profile visibility counts: {"Pending":7,"Accepted":6}
+DEBUG - 2025-08-26 04:45:35 --> Found 13 profiles in database
+DEBUG - 2025-08-26 04:45:35 --> Found 13 profiles in database
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 13 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755691261_3f82250830cc3b66fd22.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 13 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755691261_3f82250830cc3b66fd22.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 12 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690572_a268866169f3c8e7c193.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 12 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690572_a268866169f3c8e7c193.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 11 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690013_7121a9800dbc139c1791.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 11 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690013_7121a9800dbc139c1791.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 10 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 9 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755688289_0537cc439fe6236d98f1.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 10 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 8 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 9 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755688289_0537cc439fe6236d98f1.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 7 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755171007_b50953657d878ca10cf7.png"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 6 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 8 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 5 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754477072_ff9bab49e143ab8742a3.png"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 7 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755171007_b50953657d878ca10cf7.png"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 4 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754470379_a52b22cced24c0e41157.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 6 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 5 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754477072_ff9bab49e143ab8742a3.png"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 3 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 4 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754470379_a52b22cced24c0e41157.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 2 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403588_59a623aa8b46532d41cf.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 3 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 1 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 2 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403588_59a623aa8b46532d41cf.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Total valid profiles with images: 0
+DEBUG - 2025-08-26 04:45:35 --> Checking image paths for profile ID 1 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg"]
+DEBUG - 2025-08-26 04:45:35 --> Total valid profiles with images: 0

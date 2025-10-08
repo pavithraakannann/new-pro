@@ -1,0 +1,258 @@
+INFO - 2025-08-30 09:01:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-30 09:01:30 --> Raw profiles query count: 13
+DEBUG - 2025-08-30 09:01:30 --> Profile visibility counts: {"Pending":7,"Accepted":6}
+DEBUG - 2025-08-30 09:01:30 --> Found 13 profiles in database
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 13 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755691261_3f82250830cc3b66fd22.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 12 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690572_a268866169f3c8e7c193.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 11 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690013_7121a9800dbc139c1791.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 10 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 9 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755688289_0537cc439fe6236d98f1.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 8 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 7 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755171007_b50953657d878ca10cf7.png"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 6 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 5 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754477072_ff9bab49e143ab8742a3.png"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 4 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754470379_a52b22cced24c0e41157.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 3 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 2 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403588_59a623aa8b46532d41cf.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Checking image paths for profile ID 1 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg"]
+DEBUG - 2025-08-30 09:01:30 --> Total valid profiles with images: 0
+ERROR - 2025-08-30 09:01:36 --> mysqli_sql_exception: MySQL server has gone away in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1699): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(599): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(1203): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(95): CodeIgniter\BaseModel->paginate(9)
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-08-30 09:01:36 --> MySQL server has gone away
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1699): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `blogs`
+WHERE `visibility` = :visibility:', [...], false)
+ 2 SYSTEMPATH\Model.php(599): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 3 SYSTEMPATH\BaseModel.php(1203): CodeIgniter\Model->countAllResults(false)
+ 4 APPPATH\Controllers\Home.php(95): CodeIgniter\BaseModel->paginate(9)
+ 5 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\new-pro\\public\\index.php')
+INFO - 2025-08-30 09:01:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-08-30 09:01:41 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'new-pro', 3306, '', 0)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-08-30 09:01:41 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `create_profile`
+WHERE `image` != :image:
+AND `image` IS NOT NULL
+GROUP BY `id`
+ORDER BY `id` DESC', [...], false)
+ 3 SYSTEMPATH\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\new-pro\\public\\index.php')
+INFO - 2025-08-30 09:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-08-30 09:02:34 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'new-pro', 3306, '', 0)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-08-30 09:02:34 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `create_profile`
+WHERE `image` != :image:
+AND `image` IS NOT NULL
+GROUP BY `id`
+ORDER BY `id` DESC', [...], false)
+ 3 SYSTEMPATH\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\new-pro\\public\\index.php')
+INFO - 2025-08-30 09:02:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-08-30 09:02:55 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'new-pro', 3306, '', 0)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-08-30 09:02:55 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `create_profile`
+WHERE `image` != :image:
+AND `image` IS NOT NULL
+GROUP BY `id`
+ORDER BY `id` DESC', [...], false)
+ 3 SYSTEMPATH\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Home.php(56): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\new-pro\\public\\index.php')
+INFO - 2025-08-30 09:03:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-30 09:03:17 --> Raw profiles query count: 13
+DEBUG - 2025-08-30 09:03:17 --> Profile visibility counts: {"Pending":7,"Accepted":6}
+DEBUG - 2025-08-30 09:03:17 --> Found 13 profiles in database
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 13 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755691261_3f82250830cc3b66fd22.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 12 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690572_a268866169f3c8e7c193.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 11 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690013_7121a9800dbc139c1791.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 10 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 9 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755688289_0537cc439fe6236d98f1.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 8 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 7 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755171007_b50953657d878ca10cf7.png"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 6 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 5 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754477072_ff9bab49e143ab8742a3.png"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 4 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754470379_a52b22cced24c0e41157.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 3 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 2 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403588_59a623aa8b46532d41cf.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Checking image paths for profile ID 1 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg"]
+DEBUG - 2025-08-30 09:03:17 --> Total valid profiles with images: 0
+INFO - 2025-08-30 09:21:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-30 09:21:21 --> Raw profiles query count: 13
+DEBUG - 2025-08-30 09:21:21 --> Profile visibility counts: {"Pending":7,"Accepted":6}
+DEBUG - 2025-08-30 09:21:21 --> Found 13 profiles in database
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 13 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755691261_3f82250830cc3b66fd22.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755691261_3f82250830cc3b66fd22.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 12 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690572_a268866169f3c8e7c193.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690572_a268866169f3c8e7c193.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 11 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755690013_7121a9800dbc139c1791.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755690013_7121a9800dbc139c1791.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 10 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755689166_fa7c1b23ee3f4a4da9e9.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755689166_fa7c1b23ee3f4a4da9e9.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 9 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755688289_0537cc439fe6236d98f1.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755688289_0537cc439fe6236d98f1.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 8 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755687872_f46c52e53ed5c1416b38.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755687872_f46c52e53ed5c1416b38.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 7 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1755171007_b50953657d878ca10cf7.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1755171007_b50953657d878ca10cf7.png"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 6 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754626918_581a9b9c8d3c45f8c41e.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754626918_581a9b9c8d3c45f8c41e.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 5 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754477072_ff9bab49e143ab8742a3.png","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754477072_ff9bab49e143ab8742a3.png"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 4 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754470379_a52b22cced24c0e41157.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754470379_a52b22cced24c0e41157.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 3 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754418575_078daa83112a3c7cc1a7.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754418575_078daa83112a3c7cc1a7.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 2 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403588_59a623aa8b46532d41cf.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403588_59a623aa8b46532d41cf.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Checking image paths for profile ID 1 - ["C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/uploads\/profile_images\/1754403401_dbf01ec7dd3e85eaad8d.jpg","C:\\xampp\\htdocs\\new-pro\\public\\public\/frontend\/assets\/images\/profiles\/1754403401_dbf01ec7dd3e85eaad8d.jpg"]
+DEBUG - 2025-08-30 09:21:21 --> Total valid profiles with images: 0
+INFO - 2025-08-30 09:21:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:32:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:32:14 --> CSRF token verified.
+INFO - 2025-08-30 09:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:32:24 --> CSRF token verified.
+INFO - 2025-08-30 09:32:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:32:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:38:24 --> CSRF token verified.
+INFO - 2025-08-30 09:38:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:38:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-08-30 09:38:24 --> Mutual connections for user 8: Array
+(
+)
+
+DEBUG - 2025-08-30 09:38:24 --> Excluding profiles: Array
+(
+    [0] => 2
+    [1] => 4
+    [2] => 5
+    [3] => 8
+)
+
+DEBUG - 2025-08-30 09:38:25 --> Total available profiles before filtering: 3
+DEBUG - 2025-08-30 09:38:25 --> Showing 0 profiles after filtering
+INFO - 2025-08-30 09:48:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:48:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-30 09:49:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

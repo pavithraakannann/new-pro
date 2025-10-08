@@ -1,0 +1,145 @@
+INFO - 2025-08-06 05:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:01:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:01:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:01:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:01:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-08-06 05:01:38 --> Call to undefined function App\Controllers\imagecreatetruecolor()
+in APPPATH\Controllers\Home.php on line 255.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->generateCaptcha()
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\sky-demo\\new-pro\\public\\index.php')
+INFO - 2025-08-06 05:01:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:02:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:02:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-08-06 05:02:05 --> Call to undefined function App\Controllers\imagecreatetruecolor()
+in APPPATH\Controllers\Home.php on line 255.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->generateCaptcha()
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\sky-demo\\new-pro\\public\\index.php')
+INFO - 2025-08-06 05:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-08-06 05:02:11 --> Call to undefined function App\Controllers\imagecreatetruecolor()
+in APPPATH\Controllers\Home.php on line 255.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->generateCaptcha()
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\sky-demo\\new-pro\\public\\index.php')
+INFO - 2025-08-06 05:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:02:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:02:38 --> CSRF token verified.
+INFO - 2025-08-06 05:02:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:02:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:02:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:03:10 --> CSRF token verified.
+INFO - 2025-08-06 05:03:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:03:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:03:19 --> CSRF token verified.
+INFO - 2025-08-06 05:03:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-08-06 05:03:22 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-08-06 05:03:22 --> 220 smtp.gmail.com ESMTP 98e67ed59e1d1-3216128ce35sm2206492a91.29 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [27.5.59.54]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [27.5.59.54]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3216128ce35sm2206492a91.29 - gsmtp
+
+ERROR - 2025-08-06 05:03:22 --> Email error: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-3216128ce35sm2206492a91.29 - gsmtp
+<br><pre>hello: 250-smtp.gmail.com at your service, [27.5.59.54]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre><pre>starttls: 220 2.0.0 Ready to start TLS
+</pre><pre>hello: 250-smtp.gmail.com at your service, [27.5.59.54]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre>Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3216128ce35sm2206492a91.29 - gsmtp
+<br>Unable to send email using SMTP. Your server might not be configured to send mail using this method.<br><pre>Date: Wed, 6 Aug 2025 05:03:20 -0400
+To: rxaji59@gmail.com
+From: &quot;Matrimonial&quot; &lt;manojkrishnasamy2002@gmail.com&gt;
+Return-Path: &lt;manojkrishnasamy2002@gmail.com&gt;
+Cc: manojkrishnasamy2002@gmail.com
+Subject: =?UTF-8?Q?Registration=20Successful?=
+Reply-To: &lt;manojkrishnasamy2002@gmail.com&gt;
+User-Agent: CodeIgniter
+X-Sender: manojkrishnasamy2002@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;68931a58015864.10708015@gmail.com&gt;
+Mime-Version: 1.0
+
+</pre>
+INFO - 2025-08-06 05:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:03:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:03:35 --> CSRF token verified.
+INFO - 2025-08-06 05:03:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:03:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:04:40 --> CSRF token verified.
+INFO - 2025-08-06 05:04:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-08-06 05:04:40 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `cr...', 0)
+#1 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cr...')
+#2 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cr...')
+#3 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2308): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cr...', Array, false)
+#4 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\Model.php(319): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(788): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\Model.php(715): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\sky-demo\new-pro\app\Controllers\Home.php(2190): CodeIgniter\Model->insert(Array, true)
+#8 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->handle_profile()
+#9 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\sky-demo\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\sky-demo\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2025-08-06 05:04:40 --> Unknown column 'name' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2308): CodeIgniter\Database\BaseConnection->query('INSERT INTO `create_profile` (`user_id`, `name`, `fathername`, `fathername1`, `mothername`, `mothername1`, `email`, `mobileno`, `gender`, `education`, `city`, `address`, `placeofbirth`, `hours`, `age`, `image`, `mintues`, `shift`, `rasi`, `nachatiram`, `cast`, `gowthram`, `skincolor`, `feet`, `cm`, `weight`, `bloodgroup`, `religion`, `mothertongue`, `materialstatus`, `willing`, `languagespeak`, `languagewrite`, `bodytype`, `ten_school`, `ten_stream`, `ten_location`, `ten_yop`, `twelve_school`, `twelve_stream`, `twelve_location`, `twelve_yop`, `degree_collage`, `degree_stream`, `degree_location`, `degree_yop`, `master_collage`, `master_stream`, `master_location`, `master_yop`, `remarks`, `jobform`, `companyname`, `experiance`, `jobrole`, `location`, `companyid`, `salary`, `salaryper`, `remarks_one`, `companyname_one`, `businesstype`, `designation`, `location_business`, `gstfilling`, `sharevalues`, `no_ofemployes`, `business_turnover`, `business_profit`, `remarks_business`, `fatheroccupation`, `fatherlocation`, `motheroccupation`, `motherlocation`, `brothername`, `brotheroccupation`, `brotherlocation`, `sistername`, `sisteroccupation`, `sisterlocation`, `sub_caste`, `asset`, `assetdetail`, `familytype`, `created_on`, `updated_on`) VALUES (:user_id:, :name:, :fathername:, :fathername1:, :mothername:, :mothername1:, :email:, :mobileno:, :gender:, :education:, :city:, :address:, :placeofbirth:, :hours:, :age:, :image:, :mintues:, :shift:, :rasi:, :nachatiram:, :cast:, :gowthram:, :skincolor:, :feet:, :cm:, :weight:, :bloodgroup:, :religion:, :mothertongue:, :materialstatus:, :willing:, :languagespeak:, :languagewrite:, :bodytype:, :ten_school:, :ten_stream:, :ten_location:, :ten_yop:, :twelve_school:, :twelve_stream:, :twelve_location:, :twelve_yop:, :degree_collage:, :degree_stream:, :degree_location:, :degree_yop:, :master_collage:, :master_stream:, :master_location:, :master_yop:, :remarks:, :jobform:, :companyname:, :experiance:, :jobrole:, :location:, :companyid:, :salary:, :salaryper:, :remarks_one:, :companyname_one:, :businesstype:, :designation:, :location_business:, :gstfilling:, :sharevalues:, :no_ofemployes:, :business_turnover:, :business_profit:, :remarks_business:, :fatheroccupation:, :fatherlocation:, :motheroccupation:, :motherlocation:, :brothername:, :brotheroccupation:, :brotherlocation:, :sistername:, :sisteroccupation:, :sisterlocation:, :sub_caste:, :asset:, :assetdetail:, :familytype:, :created_on:, :updated_on:)', [...], false)
+ 2 SYSTEMPATH\Model.php(319): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(788): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(715): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Home.php(2190): CodeIgniter\Model->insert([...], true)
+ 6 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->handle_profile()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\sky-demo\\new-pro\\public\\index.php')
+INFO - 2025-08-06 05:06:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:07:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:07:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:07:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 05:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-08-06 15:57:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
