@@ -55,10 +55,32 @@ class Home extends BaseController
         $this->data['recentcouples'] = $recentcouples->paginate($perPage);
         $this->data['banners'] = $banners->paginate($perPage);
         // Fetch a limited set of admin-accepted profiles for the homepage slider (no pagination needed here)
-        $this->data['profile'] = $profileModel
+        $sliderQuery = $profileModel
             ->orderBy('id', 'DESC')
-            ->whereIn('visibility', ['Accepted', 'Accepted '])
-            ->findAll(12);
+            ->whereIn('visibility', ['Accepted', 'Accepted ']);
+
+        // Hide profiles the logged-in user has already sent an accepted request to;
+        // profiles with pending/rejected requests (or no request) are still shown.
+        $loggedInUserId = session()->get('user_id');
+        if ($loggedInUserId) {
+            $requestModel = new \App\Models\UserRequest();
+            $acceptedRequests = $requestModel
+                ->select('profile_user_id')
+                ->where('user_id', $loggedInUserId)
+                ->where('status', 'Accepted')
+                ->findAll();
+
+            $acceptedProfileUserIds = array_filter(array_map(
+                fn($request) => $request->profile_user_id,
+                $acceptedRequests
+            ));
+
+            if (!empty($acceptedProfileUserIds)) {
+                $sliderQuery->whereNotIn('user_id', $acceptedProfileUserIds);
+            }
+        }
+
+        $this->data['profile'] = $sliderQuery->findAll(12);
 
         // Check if the user is logged in
         $this->data['is_logged_in'] = session()->has('user_id'); // Assuming 'user_id' is set when the user logs in
