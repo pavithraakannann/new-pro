@@ -981,6 +981,8 @@ class Home extends BaseController
                 'education_detail' => $this->request->getPost('education_detail'),
                 'employed_in' => $this->request->getPost('employed_in'),
                 'number_of_brothers' => $this->request->getPost('number_of_brothers'),
+                'number_of_sisters_married' => $this->request->getPost('number_of_sisters_married'),
+                'number_of_brothers_married' => $this->request->getPost('number_of_brothers_married'), 
                 'number_of_sisters' => $this->request->getPost('number_of_sisters'),
                 'occupation' => $this->request->getPost('occupation'),
                 'skincolor' => $this->request->getPost('skincolor'),
@@ -1143,6 +1145,8 @@ class Home extends BaseController
                 'skincolor' => $this->request->getPost('skincolor'),
                 'employed_in' => $this->request->getPost('employed_in'),
                 'number_of_brothers' => $this->request->getPost('number_of_brothers'),
+                'number_of_sisters_married' => $this->request->getPost('number_of_sisters_married'),
+                'number_of_brothers_married' => $this->request->getPost('number_of_brothers_married'), 
                 'number_of_sisters' => $this->request->getPost('number_of_sisters'),
                 'occupation' => $this->request->getPost('occupation'),
                 'company_business' => $this->request->getPost('company_business'),
@@ -1393,12 +1397,47 @@ class Home extends BaseController
 
             log_message('debug', 'Total available profiles before filtering: ' . $totalProfiles);
 
-            // Fetch profiles that the user hasn't shown interest in and don't have mutual acceptance
-            $profiles = $profileModel
+            // Build the query for fetching profiles with religious preference matching
+            $profileQuery = $profileModel
                 ->where('visibility', 'Accepted')
                 ->where('gender', $oppositeGender)
-                ->whereNotIn('user_id', $excludedProfileIds)
-                ->findAll();
+                ->whereNotIn('user_id', $excludedProfileIds);
+
+            // Add religious preference filters if they exist in the user's profile
+            $religiousFilters = [];
+            
+            if (!empty($userProfile->namaz_frequency)) {
+                $religiousFilters[] = ['namaz_frequency' => $userProfile->namaz_frequency];
+            }
+            if (!empty($userProfile->church_attendance)) {
+                $religiousFilters[] = ['church_attendance' => $userProfile->church_attendance];
+            }
+            if (!empty($userProfile->sub_caste)) {
+                $religiousFilters[] = ['sub_caste' => $userProfile->sub_caste];
+            }
+            if (!empty($userProfile->cast)) {
+                $religiousFilters[] = ['cast' => $userProfile->cast];
+            }
+            if (!empty($userProfile->community)) {
+                $religiousFilters[] = ['community' => $userProfile->community];
+            }
+
+            // Apply the religious filters if any exist
+            if (!empty($religiousFilters)) {
+                $profileQuery->groupStart();
+                foreach ($religiousFilters as $filter) {
+                    $profileQuery->orWhere($filter);
+                }
+                $profileQuery->groupEnd();
+                
+                // Debug log
+                log_message('debug', 'Applied religious filters: ' . print_r($religiousFilters, true));
+            }
+
+            // Execute the query to get profiles
+            $profiles = $profileQuery->findAll();
+
+                
 
             // Debug log
             log_message('debug', 'Showing ' . count($profiles) . ' profiles after filtering');
@@ -1526,7 +1565,15 @@ class Home extends BaseController
             // ---- Build the Search Query ----
             $builder = $profileModel->builder();
             $builder->where('visibility', 'Accepted')
-                ->where('gender', $oppositeGender);
+                ->where('gender', $oppositeGender)
+                ->groupStart()
+                    ->orWhere('cast', $currentUser->cast)
+                    ->orWhere('sub_caste', $currentUser->sub_caste)
+                    ->orWhere('namaz_frequency', $currentUser->namaz_frequency)
+                    ->orWhere('church_attendance', $currentUser->church_attendance)
+                    ->orWhere('community', $currentUser->community)
+                    ->orWhere('religion', $currentUser->religion)
+                ->groupEnd();
 
             // Exclude all unwanted profiles
             if (!empty($excludeUserIds)) {
@@ -1539,11 +1586,9 @@ class Home extends BaseController
                 'religion',
                 'rasi',
                 'cast',
-                'fatherlocation',
                 'weight',
                 'cm',
                 'bloodgroup',
-                'mothertongue'
             ];
 
             foreach ($filters as $filter) {

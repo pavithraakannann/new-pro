@@ -2,9 +2,9 @@
 <?= $this->section('head') ?>
 
 <link rel="stylesheet" type="text/css" media="screen"
-    href=" <?= base_url("admin/assets/css/simple-datatables.css") ?>" />
-<script src="<?= base_url("admin/assets/js/simple-datatables.js") ?>"></script>
-<script src="<?= base_url("admin/assets/js/init-datatables.js") ?>"></script>
+    href=" <?= base_url('admin/assets/css/simple-datatables.css') ?>" />
+<script src="<?= base_url('admin/assets/js/simple-datatables.js') ?>"></script>
+<script src="<?= base_url('admin/assets/js/init-datatables.js') ?>"></script>
 <style>
     .tab-md-normal {
         white-space: normal;
@@ -13,7 +13,7 @@
     }
 </style>
 
-<link rel="stylesheet" type="text/css" media="screen" href=" <?= base_url("admin/assets/css/select2.css") ?>" />
+<link rel="stylesheet" type="text/css" media="screen" href=" <?= base_url('admin/assets/css/select2.css') ?>" />
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -52,29 +52,29 @@
                                 <td><?= esc($user->user_name) ?></td>
                                 <td><?= esc($user->user_email) ?></td>
                                 <td><?= esc($user->user_phone) ?></td>
-                                <td><?= esc($user->profile_gender ?? ($user->profile->gender ?? 'Not set')) ?></td>
+                                <td><?= esc($user->profile_gender ?? ($user->profile->gender ?? '-')) ?></td>
                                 <td class="flex items-center text-xs py-3">
-                                    <?php if (!empty($user->visibility) && $user->visibility == "Accepted") : ?>
+                                    <?php if (!empty($user->visibility) && $user->visibility == 'Accepted'): ?>
                                         <span class="text-[#4AA785]">Accepted</span>
-                                    <?php elseif ($user->visibility == "Pending") : ?>
+                                    <?php elseif ($user->visibility == 'Pending'): ?>
                                         <span class="text-black/40 dark:text-white/40">Pending</span>
-                                    <?php elseif ($user->visibility == "Rejected") : ?>
+                                    <?php elseif ($user->visibility == 'Rejected'): ?>
                                         <span class="text-[#FF0000]">Rejected</span>
-                                    <?php else : ?>
+                                    <?php else: ?>
                                         <span class="text-black/40 dark:text-white/40">Pending</span>
                                     <?php endif; ?>
                                 </td>
                                 <td class="text-center">
-                                    <?php if (!empty($user->user_id)): ?>
-                                        <a href="<?= base_url("admin/management/profile/{$user->user_id}") ?>" class="btn btn-success btn-sm text-white" style="background: rgb(3 8 72) !important; border-color: rgb(3 8 72) !important;">
-                                            View profile
-                                        </a>
-                                    <?php else: ?>
-                                        <span class="btn btn-secondary btn-sm text-white" style="background: gray !important; border-color: gray !important;">
-                                            No profile
-                                        </span>
-                                    <?php endif; ?>
-                                </td>
+    <?php if (!empty($user->id)): // Check if profile exists (create_profile.id is not null) ?>
+        <a href="<?= base_url("admin/management/profile/{$user->user_id}") ?>" class="btn btn-success btn-sm text-white" style="background: rgb(3 8 72) !important; border-color: rgb(3 8 72) !important;">
+            View profile
+        </a>
+    <?php else: ?>
+        <span class="btn btn-secondary btn-sm text-white" style="background: gray !important; border-color: gray !important;">
+            No profile
+        </span>
+    <?php endif; ?>
+</td>
                             </tr>
                         <?php endforeach; ?>
                     </tbody>

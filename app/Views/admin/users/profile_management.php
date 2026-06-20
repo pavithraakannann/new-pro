@@ -80,7 +80,6 @@
     </div>
   </form>
 </div>
-
 <div class="grid grid-cols-1 md:grid-cols-2 gap-7 mb-4">
   <div class="bg-lightwhite dark:bg-white/5 rounded-2xl p-6">
     <div class="flex flex-wrap gap-3 items-center justify-between mb-4">
@@ -410,387 +409,194 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 <script>
-  // Function to add watermark to PDF
-  function addWatermark(element) {
-    // Create watermark element
-    const watermark = document.createElement('div');
-    watermark.textContent = 'Sky Thirumanam';
-    watermark.style.position = 'fixed';
-    watermark.style.top = '50%';
-    watermark.style.left = '50%';
-    watermark.style.transform = 'translate(-50%, -50%) rotate(-45deg)';
-    watermark.style.opacity = '0.1';
-    watermark.style.fontSize = '60px';
-    watermark.style.fontWeight = 'bold';
-    watermark.style.color = 'rgb(240, 240, 240)';
-    watermark.style.pointerEvents = 'none';
-    watermark.style.zIndex = '9999';
-    watermark.style.userSelect = 'none';
-
-    // Append watermark to the element
-    const container = element.cloneNode(true);
-    container.style.position = 'relative';
-    container.appendChild(watermark);
-    return container;
-  }
-
-  document.getElementById('downloadPdf').addEventListener('click', function() {
-    // Create a clean container for the PDF content
-    const pdfContainer = document.createElement('div');
-    pdfContainer.style.padding = '20px';
-    pdfContainer.style.fontFamily = 'Arial, sans-serif';
-    pdfContainer.style.position = 'relative';
-    pdfContainer.style.maxWidth = '800px';
-    pdfContainer.style.margin = '0 auto';
-
-    // Add header with logo and title
-    const header = document.createElement('div');
-    header.style.display = 'flex';
-    header.style.justifyContent = 'space-between';
-    header.style.alignItems = 'center';
-    header.style.marginBottom = '20px';
-    header.style.borderBottom = '2px solid #eee';
-    header.style.paddingBottom = '10px';
-
-    // Add logo (you can replace this with your actual logo)
-    const logo = document.createElement('div');
-    logo.innerHTML = '<h2 style="margin: 0; color: #333;">SKY THIRUMANAM</h2>';
-    header.appendChild(logo);
-
-    // Add title
-    // const title = document.createElement('div');
-    // title.innerHTML = '<h1 style="margin: 0; color: #333; text-align: right;">Profile Details</h1>';
-    // header.appendChild(title);
-    // pdfContainer.appendChild(header);
-
-    // Add banner/hero image (show only the actual image - no overlay or text)
-    const bannerDiv = document.createElement('div');
-    bannerDiv.style.width = '100%';
-    bannerDiv.style.height = '150px';
-    bannerDiv.style.marginBottom = '20px';
-    bannerDiv.style.borderRadius = '8px';
-    bannerDiv.style.overflow = 'hidden';
-    bannerDiv.style.position = 'relative';
-    bannerDiv.style.display = 'flex';
-    bannerDiv.style.alignItems = 'center';
-    bannerDiv.style.justifyContent = 'center';
-
-    // Banner image element (use actual filename with extension)
-    const bannerImg = document.createElement('img');
-    bannerImg.src = '<?= base_url("frontend/assets/images/sky-thirumanam.png") ?>'; // <-- ensure the correct extension (.jpg/.png)
-    bannerImg.alt = 'Banner';
-    bannerImg.style.width = '100%';
-    bannerImg.style.height = '100%';
-    bannerImg.style.objectFit = 'cover';
-    bannerImg.style.display = 'block';
-
-    bannerDiv.appendChild(bannerImg);
-
-    pdfContainer.appendChild(bannerDiv);
-
-    // Main content container
-    const content = document.createElement('div');
-    content.style.marginTop = '10px';
-
-    // Create a table for the profile details
-    const table = document.createElement('table');
-    table.style.width = '100%';
-    table.style.borderCollapse = 'collapse';
-    table.style.marginBottom = '20px';
-
-    // Helper function to create a table row with two columns
-    function createTableRow(label, value, isHeader = false) {
-      if (!value || value === '-' || value === ' ') return '';
-      
-      const row = document.createElement('tr');
-      
-      const labelCell = document.createElement('td');
-      labelCell.textContent = label;
-      labelCell.style.padding = '8px';
-      labelCell.style.border = '1px solid #ddd';
-      labelCell.style.width = '30%';
-      labelCell.style.fontWeight = 'bold';
-      labelCell.style.backgroundColor = isHeader ? '#f5f5f5' : 'transparent';
-      
-      const valueCell = document.createElement('td');
-      valueCell.textContent = value;
-      valueCell.style.padding = '8px';
-      valueCell.style.border = '1px solid #ddd';
-      valueCell.style.width = '70%';
-      
-      row.appendChild(labelCell);
-      row.appendChild(valueCell);
-      
-      return row;
+  document.addEventListener("DOMContentLoaded", function() {
+    const downloadBtn = document.getElementById("downloadPdf");
+    if (!downloadBtn) {
+      console.error("❌ No #downloadPdf button found.");
+      return;
     }
 
-    // Personal Information Section
-    const personalInfoHeader = document.createElement('tr');
-    personalInfoHeader.innerHTML = `
-      <td colspan="2" style="background-color: #f5f5f5; padding: 10px; font-weight: bold; border: 1px solid #ddd;">
-        Personal Information
-      </td>
-    `;
-    table.appendChild(personalInfoHeader);
+    downloadBtn.addEventListener("click", function(e) {
+      e.preventDefault();
 
-    // Add personal details
-    const fullName = '<?= isset($profile->first_name) ? $profile->first_name : '' ?> <?= isset($profile->last_name) ? $profile->last_name : '' ?>'.trim();
-    if (fullName.trim()) table.appendChild(createTableRow('Full Name', fullName));
-    if ('<?= isset($profile->matrimony_id) ? $profile->matrimony_id : '' ?>' ) table.appendChild(createTableRow('Profile ID', '<?= $profile->matrimony_id ?>'));
-    
-    const dob = '<?= isset($profile->dob) ? $profile->dob : (isset($user['dob']) ? $user['dob'] : '') ?>';
-    if (dob) table.appendChild(createTableRow('Date of Birth', dob));
-    
-    if ('<?= isset($profile->age) ? $profile->age : '' ?>' ) table.appendChild(createTableRow('Age', '<?= $profile->age ?>'));
-    if ('<?= isset($profile->gender) ? $profile->gender : '' ?>' ) table.appendChild(createTableRow('Gender', '<?= $profile->gender ?>'));
-    if ('<?= isset($profile->materialstatus) ? $profile->materialstatus : '' ?>' ) table.appendChild(createTableRow('Marital Status', '<?= $profile->materialstatus ?>'));
+      // ✅ Main PDF container
+      const pdfContainer = document.createElement("div");
+      pdfContainer.style.padding = "20px";
+      pdfContainer.style.fontFamily = "Arial, sans-serif";
+      pdfContainer.style.maxWidth = "800px";
+      pdfContainer.style.margin = "0 auto";
 
-    // Contact Information Section
-    const contactHeader = document.createElement('tr');
-    contactHeader.innerHTML = `
-      <td colspan="2" style="background-color: #f5f5f5; padding: 10px; font-weight: bold; border: 1px solid #ddd; margin-top: 15px;">
-        Contact Information
-      </td>
-    `;
-    table.appendChild(contactHeader);
+      // ✅ Banner
+      const banner = document.createElement("img");
+      banner.src = "<?= base_url('frontend/assets/images/sky-thirumanam.png') ?>";
+      banner.style.width = "100%";
+      banner.style.height = "120px";
+      banner.style.objectFit = "cover";
+      banner.style.borderRadius = "8px";
+      pdfContainer.appendChild(banner);
 
-    const mobile = '<?= isset($profile->mobileno) ? $profile->mobileno : (isset($user['telephone']) ? $user['telephone'] : '') ?>';
-    if (mobile) table.appendChild(createTableRow('Mobile', mobile));
-    
-    const email = '<?= isset($profile->email) ? $profile->email : (isset($user['email']) ? $user['email'] : '') ?>';
-    if (email) table.appendChild(createTableRow('Email', email));
-    
-    if ('<?= isset($profile->address) ? $profile->address : '' ?>' ) table.appendChild(createTableRow('Address', '<?= $profile->address ?>'));
-    if ('<?= isset($profile->city) ? $profile->city : '' ?>' ) table.appendChild(createTableRow('City', '<?= $profile->city ?>'));
-    if ('<?= isset($profile->state) ? $profile->state : '' ?>' ) table.appendChild(createTableRow('State', '<?= $profile->state ?>'));
-    if ('<?= isset($profile->country) ? $profile->country : '' ?>' ) table.appendChild(createTableRow('Country', '<?= $profile->country ?>'));
+      // ✅ Dynamic Images Section (All profile images, 2 per row)
+      const imgSection = document.createElement("div");
+      imgSection.style.display = "grid";
+      // 2 images per row
+      imgSection.style.gridTemplateColumns = "repeat(2, 1fr)";
+      imgSection.style.gap = "10px";
+      imgSection.style.margin = "20px 0";
+      imgSection.style.textAlign = "center";
 
-    // Religious Information Section
-    const religiousHeader = document.createElement('tr');
-    religiousHeader.innerHTML = `
-      <td colspan="2" style="background-color: #f5f5f5; padding: 10px; font-weight: bold; border: 1px solid #ddd; margin-top: 15px;">
-        Religious Information
-      </td>
-    `;
-    table.appendChild(religiousHeader);
+      // All possible images
+      const imgSources = [
+        "<?= base_url('uploads/profiles/' . ($profile->image ?? 'default-image.jpg')) ?>",
+        "<?= base_url('uploads/secimage/' . ($profile->upload_secimage ?? 'default-image.jpg')) ?>",
+        "<?= base_url('uploads/thirdimage/' . ($profile->upload_thirdimage ?? 'default-image.jpg')) ?>",
+        "<?= base_url('uploads/navamsam/' . ($profile->upload_navamsam_kattam ?? 'default-image.jpg')) ?>",
+        "<?= base_url('uploads/jadhagam/' . ($profile->upload_jadhagam ?? 'default-image.jpg')) ?>"
+      ];
 
-    const religion = '<?= isset($profile->religion) ? $profile->religion : (isset($user['religion']) ? $user['religion'] : '') ?>';
-    if (religion) table.appendChild(createTableRow('Religion', religion));
-    
-    if ('<?= isset($profile->cast) ? $profile->cast : '' ?>' ) table.appendChild(createTableRow('Caste', '<?= $profile->cast ?>'));
-    if ('<?= isset($profile->sub_caste) ? $profile->sub_caste : '' ?>' ) table.appendChild(createTableRow('Sub Caste', '<?= $profile->sub_caste ?>'));
-    if ('<?= isset($profile->rasi) ? $profile->rasi : '' ?>' ) table.appendChild(createTableRow('Rasi', '<?= $profile->rasi ?>'));
-    if ('<?= isset($profile->nachatiram) ? $profile->nachatiram : '' ?>' ) table.appendChild(createTableRow('Nachatiram', '<?= $profile->nachatiram ?>'));
-    if ('<?= isset($profile->gowthram) ? $profile->gowthram : '' ?>' ) table.appendChild(createTableRow('Gowthram', '<?= $profile->gowthram ?>'));
-    if ('<?= isset($profile->namaz_frequency) ? $profile->namaz_frequency : '' ?>' ) table.appendChild(createTableRow('Namaz Frequency', '<?= $profile->namaz_frequency ?>'));
-    if ('<?= isset($profile->church_attendance) ? $profile->church_attendance : '' ?>' ) table.appendChild(createTableRow('Church Attendance', '<?= $profile->church_attendance ?>'));
-
-    // Professional Information Section
-    const professionalHeader = document.createElement('tr');
-    professionalHeader.innerHTML = `
-      <td colspan="2" style="background-color: #f5f5f5; padding: 10px; font-weight: bold; border: 1px solid #ddd; margin-top: 15px;">
-        Professional Information
-      </td>
-    `;
-    table.appendChild(professionalHeader);
-
-    if ('<?= isset($profile->education) ? $profile->education : '' ?>' ) table.appendChild(createTableRow('Education', '<?= $profile->education ?>'));
-    if ('<?= isset($profile->occupation) ? $profile->occupation : '' ?>' ) table.appendChild(createTableRow('Occupation', '<?= $profile->occupation ?>'));
-    if ('<?= isset($profile->company_business) ? $profile->company_business : '' ?>' ) table.appendChild(createTableRow('Company/Business', '<?= $profile->company_business ?>'));
-    if ('<?= isset($profile->annual_income) ? $profile->annual_income : '' ?>' ) table.appendChild(createTableRow('Annual Income', '<?= $profile->annual_income ?>'));
-
-    // Add the table to the content
-    content.appendChild(table);
-
-    // Add profile photo if available
-    const profilePhoto = document.querySelector('.table-responsive img');
-    if (profilePhoto) {
-      const imgContainer = document.createElement('div');
-      imgContainer.style.textAlign = 'center';
-      imgContainer.style.margin = '20px 0';
-      const img = document.createElement('img');
-      img.src = profilePhoto.src;
-      img.style.maxWidth = '200px';
-      img.style.border = '1px solid #ddd';
-      img.style.padding = '5px';
-      img.style.borderRadius = '4px';
-      imgContainer.appendChild(img);
-      content.insertBefore(imgContainer, content.firstChild);
-    }
-
-    // Add footer
-    const footer = document.createElement('div');
-    footer.style.marginTop = '30px';
-    footer.style.paddingTop = '10px';
-    footer.style.borderTop = '1px solid #eee';
-    footer.style.textAlign = 'center';
-    footer.style.fontSize = '12px';
-    footer.style.color = '#777';
-    footer.innerHTML = 'Generated on ' + new Date().toLocaleDateString() + ' | SKY THIRUMANAM';
-
-    // Add all elements to the PDF container
-    pdfContainer.appendChild(content);
-    pdfContainer.appendChild(footer);
-
-    // Add family details if available
-    const familyDetails = [{
-        label: 'Father\'s Name',
-        value: '<?= isset($profile->fathername) ? $profile->fathername : '' ?>'
-      },
-      {
-        label: 'Father\'s Occupation',
-        value: '<?= isset($profile->fatheroccupation) ? $profile->fatheroccupation : '' ?>'
-      },
-      {
-        label: 'Mother\'s Name',
-        value: '<?= isset($profile->mothername) ? $profile->mothername : '' ?>'
-      },
-      {
-        label: 'Mother\'s Occupation',
-        value: '<?= isset($profile->motheroccupation) ? $profile->motheroccupation : '' ?>'
-      },
-      {
-        label: 'Number of Brothers',
-        value: '<?= isset($profile->number_of_brothers) ? $profile->number_of_brothers : '' ?>'
-      },
-      {
-        label: 'Number of Sisters',
-        value: '<?= isset($profile->number_of_sisters) ? $profile->number_of_sisters : '' ?>'
-      },
-      {
-        label: 'Family Type',
-        value: '<?= isset($profile->familytype) ? $profile->familytype : '' ?>'
-      },
-      {
-        label: 'Family Status',
-        value: '<?= isset($profile->family_status) ? $profile->family_status : '' ?>'
-      }
-    ].filter(item => item.value);
-
-    if (familyDetails.length > 0) {
-      const familySection = document.createElement('div');
-      familySection.style.marginBottom = '30px';
-      familySection.style.padding = '20px';
-      familySection.style.border = '1px solid #e0e0e0';
-      familySection.style.borderRadius = '8px';
-
-      const familyTitle = document.createElement('h2');
-      familyTitle.textContent = 'Family Details';
-      familyTitle.style.color = '#2c3e50';
-      familyTitle.style.marginBottom = '15px';
-      familySection.appendChild(familyTitle);
-
-      const familyGrid = document.createElement('div');
-      familyGrid.style.display = 'grid';
-      familyGrid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(300px, 1fr))';
-      familyGrid.style.gap = '15px';
-
-      familyDetails.forEach(item => {
-        if (item.value) {
-          const div = document.createElement('div');
-          div.style.marginBottom = '8px';
-          div.innerHTML = `<strong>${item.label}:</strong> ${item.value}`;
-          familyGrid.appendChild(div);
+      // Loop through images and skip default ones
+      imgSources.forEach(src => {
+        if (!src.includes('default-image.jpg')) {
+          const img = document.createElement("img");
+          img.src = src;
+          img.style.width = "100%"; // fills half of container
+          img.style.border = "1px solid #ddd";
+          img.style.borderRadius = "6px";
+          img.style.padding = "4px";
+          imgSection.appendChild(img);
         }
       });
 
-      familySection.appendChild(familyGrid);
-      pdfContainer.appendChild(familySection);
-    }
-
-    // Add to document
-    document.body.appendChild(pdfContainer);
-
-    // Options for PDF generation
-    const opt = {
-      margin: 10,
-      filename: `Sky_Thirumanam_Profile_${'<?= isset($profile->matrimony_id) ? $profile->matrimony_id : 'profile' ?>'}.pdf`,
-      image: {
-        type: 'jpeg',
-        quality: 0.98
-      },
-      html2canvas: {
-        scale: 2,
-        onclone: function(clonedDoc) {
-          // Add watermark to the cloned document
-          const container = clonedDoc.getElementById(pdfContainer.id) || pdfContainer.cloneNode(true);
-          const watermark = document.createElement('div');
-          watermark.textContent = 'SKY THIRUMANAM';
-          watermark.style.position = 'fixed';
-          watermark.style.top = '50%';
-          watermark.style.left = '50%';
-          watermark.style.transform = 'translate(-50%, -50%) rotate(-45deg)';
-          watermark.style.opacity = '0.6';
-          watermark.style.fontSize = '100px';
-          watermark.style.fontWeight = 'bold';
-          watermark.style.color = 'rgb(240, 240, 240)';
-          watermark.style.pointerEvents = 'none';
-          watermark.style.zIndex = '9999';
-          watermark.style.width = '100%';
-          watermark.style.height = '100%';
-          watermark.style.textAlign = 'center';
-          watermark.style.display = 'flex';
-          watermark.style.alignItems = 'center';
-          watermark.style.justifyContent = 'center';
-          watermark.style.fontFamily = 'Arial, sans-serif';
-          watermark.style.userSelect = 'none';
-          watermark.style.whiteSpace = 'nowrap';
-          container.appendChild(watermark);
-        }
-      },
-      jsPDF: {
-        unit: 'mm',
-        format: 'a4',
-        orientation: 'portrait'
+      if (imgSection.children.length > 0) {
+        pdfContainer.appendChild(imgSection);
       }
-    };
 
-    // Add watermark to the main container before generating PDF
-    const watermark = document.createElement('div');
-    watermark.textContent = 'SKY THIRUMANAM';
-    watermark.style.position = 'fixed';
-    watermark.style.top = '50%';
-    watermark.style.left = '50%';
-    watermark.style.transform = 'translate(-50%, -50%) rotate(-45deg)';
-    watermark.style.opacity = '0.6';
-    watermark.style.fontSize = '100px';
-    watermark.style.fontWeight = 'bold';
-    watermark.style.color = 'rgb(240, 240, 240)';
-    watermark.style.pointerEvents = 'none';
-    watermark.style.zIndex = '9999';
-    watermark.style.width = '100%';
-    watermark.style.height = '100%';
-    watermark.style.textAlign = 'center';
-    watermark.style.display = 'flex';
-    watermark.style.alignItems = 'center';
-    watermark.style.justifyContent = 'center';
-    watermark.style.fontFamily = 'Arial, sans-serif';
-    watermark.style.userSelect = 'none';
-    watermark.style.whiteSpace = 'nowrap';
 
-    // Add watermark to the container
-    pdfContainer.style.position = 'relative';
-    pdfContainer.appendChild(watermark);
+      // ✅ Function to create table and section headers
+      function createSection(title) {
+        const sectionHeader = document.createElement("h3");
+        sectionHeader.textContent = title;
+        sectionHeader.style.background = "#f3f3f3";
+        sectionHeader.style.padding = "8px 10px";
+        sectionHeader.style.marginTop = "20px";
+        sectionHeader.style.fontSize = "16px";
+        sectionHeader.style.borderLeft = "4px solid #007bff";
+        pdfContainer.appendChild(sectionHeader);
 
-    // Generate PDF with proper error handling
-    html2pdf()
-      .set(opt)
-      .from(pdfContainer)
-      .save()
-      .then(() => {
-        // Clean up after successful PDF generation
-        if (pdfContainer.parentNode) {
-          document.body.removeChild(pdfContainer);
-        }
-      })
-      .catch(err => {
-        console.error('Error generating PDF:', err);
-        alert('Error generating PDF. Please try again.');
-        // Clean up even if there's an error
-        if (pdfContainer.parentNode) {
-          document.body.removeChild(pdfContainer);
-        }
+        const table = document.createElement("table");
+        table.style.width = "100%";
+        table.style.borderCollapse = "collapse";
+        table.style.marginTop = "5px";
+        pdfContainer.appendChild(table);
+        return table;
+      }
+
+      function addRow(table, label, value) {
+        if (!value || value.trim() === "" || value === "-") return;
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+        <td style="border:1px solid #ccc;padding:6px;font-weight:bold;width:30%;">${label}</td>
+        <td style="border:1px solid #ccc;padding:6px;">${value}</td>
+      `;
+        table.appendChild(tr);
+      }
+
+      // ✅ PERSONAL INFO
+      const personalTable = createSection("Personal Information");
+      addRow(personalTable, "Full Name", "<?= trim(($profile->first_name ?? '') . ' ' . ($profile->last_name ?? '')) ?>");
+      addRow(personalTable, "Profile ID", "<?= $profile->matrimony_id ?? '' ?>");
+      addRow(personalTable, "Gender", "<?= $profile->gender ?? '' ?>");
+      addRow(personalTable, "Age", "<?= $profile->age ?? '' ?>");
+      addRow(personalTable, "DOB", "<?= $profile->dob ?? '' ?>");
+      addRow(personalTable, "Marital Status", "<?= $profile->materialstatus ?? '' ?>");
+      addRow(personalTable, "Height", "<?= $profile->height ?? '' ?>");
+      addRow(personalTable, "Weight", "<?= $profile->weight ?? '' ?>");
+      addRow(personalTable, "Physical Status", "<?= $profile->physical_status ?? '' ?>");
+      addRow(personalTable, "Complexion", "<?= $profile->complexion ?? '' ?>");
+
+      // ✅ CONTACT INFO
+      const contactTable = createSection("Contact Information");
+      addRow(contactTable, "Mobile", "<?= $profile->mobileno ?? '' ?>");
+      addRow(contactTable, "Email", "<?= $profile->email ?? '' ?>");
+      addRow(contactTable, "City", "<?= $profile->city ?? '' ?>");
+      addRow(contactTable, "State", "<?= $profile->state ?? '' ?>");
+      addRow(contactTable, "Country", "<?= $profile->country ?? '' ?>");
+      addRow(contactTable, "Address", "<?= $profile->address ?? '' ?>");
+
+      // ✅ RELIGIOUS INFO
+      const religiousTable = createSection("Religious Information");
+      addRow(religiousTable, "Religion", "<?= $profile->religion ?? '' ?>");
+      addRow(religiousTable, "Caste", "<?= $profile->cast ?? '' ?>");
+      addRow(religiousTable, "Sub Caste", "<?= $profile->sub_caste ?? '' ?>");
+      addRow(religiousTable, "Rasi", "<?= $profile->rasi ?? '' ?>");
+      addRow(religiousTable, "Nachatiram", "<?= $profile->nachatiram ?? '' ?>");
+      addRow(religiousTable, "Gothram", "<?= $profile->gothram ?? '' ?>");
+      addRow(religiousTable, "Namaz Frequency", "<?= $profile->namaz_frequency ?? '' ?>");
+      addRow(religiousTable, "Church Attendance", "<?= $profile->church_attendance ?? '' ?>");
+
+      // ✅ EDUCATION & JOB INFO
+      const educationTable = createSection("Education & Professional Information");
+      addRow(educationTable, "Education", "<?= $profile->education ?? '' ?>");
+      addRow(educationTable, "Occupation", "<?= $profile->occupation ?? '' ?>");
+      addRow(educationTable, "Company", "<?= $profile->company_business ?? '' ?>");
+      addRow(educationTable, "Annual Income", "<?= $profile->annual_income ?? '' ?>");
+      addRow(educationTable, "Work Location", "<?= $profile->work_location ?? '' ?>");
+
+      // ✅ FAMILY INFO
+      const familyTable = createSection("Family Information");
+      addRow(familyTable, "Father Name", "<?= $profile->fathername ?? '' ?>");
+      addRow(familyTable, "Father Occupation", "<?= $profile->father_occupation ?? '' ?>");
+      addRow(familyTable, "Mother Name", "<?= $profile->mothername ?? '' ?>");
+      addRow(familyTable, "Mother Occupation", "<?= $profile->mother_occupation ?? '' ?>");
+      addRow(familyTable, "No. of Brothers", "<?= $profile->number_of_brothers ?? '' ?>");
+      addRow(familyTable, "No. of Sisters", "<?= $profile->number_of_sisters ?? '' ?>");
+      addRow(familyTable, "Family Type", "<?= $profile->family_type ?? '' ?>");
+      addRow(familyTable, "Family Values", "<?= $profile->family_values ?? '' ?>");
+
+      // ✅ Watermark
+      const watermark = document.createElement("div");
+      watermark.textContent = "SKY THIRUMANAM";
+      Object.assign(watermark.style, {
+        position: "fixed",
+        top: "50%",
+        left: "50%",
+        transform: "translate(-50%, -50%) rotate(-45deg)",
+        opacity: "0.1",
+        fontSize: "80px",
+        fontWeight: "bold",
+        color: "#ccc",
+        pointerEvents: "none",
+        zIndex: "9999"
       });
+      pdfContainer.appendChild(watermark);
+
+      // ✅ Generate PDF
+      const options = {
+        margin: 10,
+        filename: `Sky_Thirumanam_Profile_<?= $profile->matrimony_id ?? 'profile' ?>.pdf`,
+        image: {
+          type: "jpeg",
+          quality: 0.98
+        },
+        html2canvas: {
+          scale: 2
+        },
+        jsPDF: {
+          unit: "mm",
+          format: "a4",
+          orientation: "portrait"
+        }
+      };
+
+      html2pdf()
+        .set(options)
+        .from(pdfContainer)
+        .save()
+        .then(() => console.log("✅ PDF downloaded successfully"))
+        .catch(err => {
+          console.error("❌ PDF Error:", err);
+          alert("Something went wrong while creating the PDF!");
+        });
+    });
   });
 </script>
 

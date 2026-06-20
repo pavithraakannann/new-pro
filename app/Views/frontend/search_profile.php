@@ -43,8 +43,7 @@
                             </div>
                         </div>
 
-                        <!-- Religion Filter -->
-                        <div class="filt-com lhs-cate">
+                        <!-- <div class="filt-com lhs-cate">
                             <h4><i class="fa fa-bell-o"></i> Religion</h4>
                             <div class="form-group">
                                 <select class="chosen-select" name="religion">
@@ -55,7 +54,7 @@
                                     <?php endforeach; ?>
                                 </select>
                             </div>
-                        </div>
+                        </div> -->
 
                         <!-- Rasi Filter -->
                         <div class="filt-com lhs-cate">
@@ -111,15 +110,14 @@
                             </div>
                         </div>
 
-                        <!-- Mother Tongue Filter -->
-                        <div class="filt-com lhs-cate">
+                        <!-- <div class="filt-com lhs-cate">
                             <h4><i class="fa fa-language"></i> Mother Tongue</h4>
                             <div class="form-group">
                                 <input type="text" name="mothertongue" class="form-control"
                                     placeholder="Enter mother tongue"
                                     value="<?= isset($_GET['mothertongue']) ? esc($_GET['mothertongue']) : '' ?>">
                             </div>
-                        </div>
+                        </div> -->
 
                         <li class="mx-auto text-center mb-4">
                             <button type="submit" class="button btn cta-3 filter w-100">Filter Profile</button>
@@ -240,7 +238,6 @@
                             <?php endif; ?>
                         </ul>
                     </div>
-                     
                 </div>
             </div>
         </div>

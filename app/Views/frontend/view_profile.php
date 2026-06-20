@@ -49,7 +49,7 @@
                                     Send interest
                                 </span>
                             <?php else: ?>
-                                <a id="createProfileBtn" class="cta cta-sendint w-100" href="javascript:void(0);">
+                                <a id="createProfileBtn" class="cta cta-sendint w-100" href="#">
                                     Send interest
                                 </a>
                             <?php endif; ?>
@@ -297,7 +297,7 @@
     </div>
 </div>
 
-<div id="requestModal" style="display: none;">
+<div id="requestModal" >
     <div>
         <h3>Request Sent</h3>
         <p>Your request has been successfully sent to the admin.</p>

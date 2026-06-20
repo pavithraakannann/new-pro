@@ -1,0 +1,265 @@
+INFO - 2026-06-20 07:40:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-20 07:40:05 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'new-pro', 3306, '', 0)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1699): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(599): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(1203): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(51): CodeIgniter\BaseModel->paginate(9)
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1699): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(599): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(1203): CodeIgniter\Model->countAllResults(false)
+#5 C:\xampp\htdocs\new-pro\app\Controllers\Home.php(51): CodeIgniter\BaseModel->paginate(9)
+#6 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2026-06-20 07:40:05 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 428.
+ 1 SYSTEMPATH\Database\BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1699): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `blogs`
+WHERE `visibility` = :visibility:', [...], false)
+ 3 SYSTEMPATH\Model.php(599): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 4 SYSTEMPATH\BaseModel.php(1203): CodeIgniter\Model->countAllResults(false)
+ 5 APPPATH\Controllers\Home.php(51): CodeIgniter\BaseModel->paginate(9)
+ 6 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\new-pro\\public\\index.php')
+INFO - 2026-06-20 07:44:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:44:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:44:33 --> CSRF token verified.
+INFO - 2026-06-20 07:44:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:44:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:45:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:45:46 --> CSRF token verified.
+INFO - 2026-06-20 07:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-20 07:46:07 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-06-20 07:46:07 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-84564d8a7f0sm1413042b3a.13 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2409:40f4:411d:5a7b:b0ab:2d9e:1372:c842]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 
+The following SMTP error was encountered: 
+ERROR - 2026-06-20 07:46:07 --> Email error: 220 smtp.gmail.com ESMTP d2e1a72fcca58-84564d8a7f0sm1413042b3a.13 - gsmtp
+<br><pre>hello: 250-smtp.gmail.com at your service, [2409:40f4:411d:5a7b:b0ab:2d9e:1372:c842]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+</pre><pre>starttls: 220 2.0.0 Ready to start TLS
+</pre><pre>hello: </pre>The following SMTP error was encountered: <br>Unable to send email using SMTP. Your server might not be configured to send mail using this method.<br><pre>Date: Sat, 20 Jun 2026 07:45:46 +0000
+To: rxaji59@gmail.com
+From: &quot;Matrimonial&quot; &lt;manojkrishnasamy2002@gmail.com&gt;
+Return-Path: &lt;manojkrishnasamy2002@gmail.com&gt;
+Cc: manojkrishnasamy2002@gmail.com
+Subject: =?UTF-8?Q?Password=20Reset=20Successful?=
+Reply-To: &lt;manojkrishnasamy2002@gmail.com&gt;
+User-Agent: CodeIgniter
+X-Sender: manojkrishnasamy2002@gmail.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;6a36452a4c1a27.92643747@gmail.com&gt;
+Mime-Version: 1.0
+
+</pre>
+INFO - 2026-06-20 07:46:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:46:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:46:21 --> CSRF token verified.
+INFO - 2026-06-20 07:46:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:46:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:46:22 --> Mutual connections for user 3: Array
+(
+    [0] => 2
+)
+
+DEBUG - 2026-06-20 07:46:22 --> Excluding profiles: Array
+(
+    [0] => 2
+    [2] => 3
+)
+
+DEBUG - 2026-06-20 07:46:22 --> Total available profiles before filtering: 1
+DEBUG - 2026-06-20 07:46:22 --> Applied religious filters: Array
+(
+    [0] => Array
+        (
+            [namaz_frequency] => mckxncvncvnv
+        )
+
+    [1] => Array
+        (
+            [church_attendance] => cndjxvncvn
+        )
+
+    [2] => Array
+        (
+            [sub_caste] => vc  cvb
+        )
+
+    [3] => Array
+        (
+            [cast] => Kochu Velan
+        )
+
+)
+
+DEBUG - 2026-06-20 07:46:22 --> Showing 0 profiles after filtering
+INFO - 2026-06-20 07:46:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:46:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:46:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:46:44 --> Mutual connections for user 3: Array
+(
+    [0] => 2
+)
+
+DEBUG - 2026-06-20 07:46:44 --> Excluding profiles: Array
+(
+    [0] => 2
+    [2] => 3
+)
+
+DEBUG - 2026-06-20 07:46:44 --> Total available profiles before filtering: 1
+DEBUG - 2026-06-20 07:46:44 --> Applied religious filters: Array
+(
+    [0] => Array
+        (
+            [namaz_frequency] => mckxncvncvnv
+        )
+
+    [1] => Array
+        (
+            [church_attendance] => cndjxvncvn
+        )
+
+    [2] => Array
+        (
+            [sub_caste] => vc  cvb
+        )
+
+    [3] => Array
+        (
+            [cast] => Kochu Velan
+        )
+
+)
+
+DEBUG - 2026-06-20 07:46:44 --> Showing 0 profiles after filtering
+INFO - 2026-06-20 07:47:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:47:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:47:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:47:55 --> Session Login Value: true
+INFO - 2026-06-20 07:47:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:47:56 --> Session Login Value: true
+INFO - 2026-06-20 07:48:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:48:20 --> Session Login Value: true
+INFO - 2026-06-20 07:48:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:48:23 --> Session Login Value: true
+INFO - 2026-06-20 07:48:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:48:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:48:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:48:52 --> Session Login Value: true
+INFO - 2026-06-20 07:48:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:48:57 --> Session Login Value: true
+INFO - 2026-06-20 07:49:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:02 --> Session Login Value: true
+ERROR - 2026-06-20 07:49:03 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:49:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:06 --> Session Login Value: true
+INFO - 2026-06-20 07:49:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:06 --> Session Login Value: true
+INFO - 2026-06-20 07:49:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:11 --> Session Login Value: true
+ERROR - 2026-06-20 07:49:11 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:49:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:13 --> Session Login Value: true
+INFO - 2026-06-20 07:49:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:14 --> Session Login Value: true
+INFO - 2026-06-20 07:49:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:18 --> Session Login Value: true
+ERROR - 2026-06-20 07:49:18 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:49:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:21 --> Session Login Value: true
+INFO - 2026-06-20 07:49:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:21 --> Session Login Value: true
+INFO - 2026-06-20 07:49:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-20 07:49:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:38 --> Session Login Value: true
+ERROR - 2026-06-20 07:49:38 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:49:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:41 --> Session Login Value: true
+INFO - 2026-06-20 07:49:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:41 --> Session Login Value: true
+INFO - 2026-06-20 07:49:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:44 --> Session Login Value: true
+ERROR - 2026-06-20 07:49:44 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:49:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:47 --> Session Login Value: true
+INFO - 2026-06-20 07:49:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:47 --> Session Login Value: true
+INFO - 2026-06-20 07:49:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:51 --> Session Login Value: true
+ERROR - 2026-06-20 07:49:51 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:49:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:53 --> Session Login Value: true
+INFO - 2026-06-20 07:49:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:53 --> Session Login Value: true
+INFO - 2026-06-20 07:49:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:49:56 --> Session Login Value: true
+ERROR - 2026-06-20 07:49:56 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:50:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:00 --> Session Login Value: true
+INFO - 2026-06-20 07:50:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:00 --> Session Login Value: true
+INFO - 2026-06-20 07:50:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:07 --> Session Login Value: true
+ERROR - 2026-06-20 07:50:07 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:50:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:09 --> Session Login Value: true
+INFO - 2026-06-20 07:50:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:10 --> Session Login Value: true
+INFO - 2026-06-20 07:50:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:26 --> Session Login Value: true
+ERROR - 2026-06-20 07:50:26 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:50:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:29 --> Session Login Value: true
+INFO - 2026-06-20 07:50:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:30 --> Session Login Value: true
+INFO - 2026-06-20 07:50:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:36 --> Session Login Value: true
+ERROR - 2026-06-20 07:50:36 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2026-06-20 07:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:39 --> Session Login Value: true
+INFO - 2026-06-20 07:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-20 07:50:39 --> Session Login Value: true
+INFO - 2026-06-20 07:50:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

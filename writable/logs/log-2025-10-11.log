@@ -1,0 +1,2390 @@
+INFO - 2025-10-11 11:35:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 11:35:27 --> Session Login Value: null
+INFO - 2025-10-11 11:35:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 11:35:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 11:35:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 11:35:37 --> Session Login Value: true
+INFO - 2025-10-11 11:35:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 11:35:38 --> Session Login Value: true
+INFO - 2025-10-11 11:35:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 11:35:40 --> Session Login Value: true
+INFO - 2025-10-11 12:08:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:08:22 --> Session Login Value: true
+INFO - 2025-10-11 12:10:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:10:14 --> Session Login Value: true
+CRITICAL - 2025-10-11 12:10:14 --> syntax error, unexpected token "endif"
+in APPPATH\Views\admin\users\userprofile_management.php on line 74.
+ 1 SYSTEMPATH\View\View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1190): CodeIgniter\View\View->render('admin/users/userprofile_management', [], true)
+ 3 APPPATH\Controllers\admin\master\UserProfileManagement.php(44): view('admin/users/userprofile_management', [...])
+ 4 APPPATH\Controllers\admin\master\UserProfileManagement.php(26): App\Controllers\admin\master\UserProfileManagement->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->index()
+ 6 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 12:37:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:37:19 --> Session Login Value: true
+INFO - 2025-10-11 12:38:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:38:12 --> Session Login Value: true
+INFO - 2025-10-11 12:45:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:45:20 --> Session Login Value: true
+INFO - 2025-10-11 12:45:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:45:51 --> Session Login Value: true
+INFO - 2025-10-11 12:45:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:45:52 --> Session Login Value: true
+INFO - 2025-10-11 12:45:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:45:53 --> Session Login Value: true
+INFO - 2025-10-11 12:47:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:47:20 --> Session Login Value: true
+ERROR - 2025-10-11 12:47:20 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`NULL` ASC, `create_profile`.`id` DESC, `auth_users`.`username` ASC' at line 4 in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `create_...', 0)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `create_...')
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `create_...')
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT `create_...', Array, false)
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\new-pro\app\Controllers\admin\master\UserProfileManagement.php(41): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\new-pro\app\Controllers\admin\master\UserProfileManagement.php(26): App\Controllers\admin\master\UserProfileManagement->dashboard()
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->index()
+#9 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+#10 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-10-11 12:47:20 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`NULL` ASC, `create_profile`.`id` DESC, `auth_users`.`username` ASC' at line 4
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT `create_profile`.*, `auth_users`.`username` as `user_name`, `auth_users`.`email` as `user_email`, `create_profile`.`gender` AS `profile_gender`, `auth_users`.`telephone` as `user_phone`
+FROM `create_profile`
+RIGHT JOIN `auth_users` ON `auth_users`.`id` = `create_profile`.`user_id`
+ORDER BY `create_profile`.`id IS` `NULL` ASC, `create_profile`.`id` DESC, `auth_users`.`username` ASC', [], false)
+ 2 SYSTEMPATH\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\admin\master\UserProfileManagement.php(41): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\admin\master\UserProfileManagement.php(26): App\Controllers\admin\master\UserProfileManagement->dashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 12:47:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:47:22 --> Session Login Value: true
+ERROR - 2025-10-11 12:47:22 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`NULL` ASC, `create_profile`.`id` DESC, `auth_users`.`username` ASC' at line 4 in C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `create_...', 0)
+#1 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `create_...')
+#2 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseConnection.php(607): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `create_...')
+#3 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT `create_...', Array, false)
+#4 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\new-pro\app\Controllers\admin\master\UserProfileManagement.php(41): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\new-pro\app\Controllers\admin\master\UserProfileManagement.php(26): App\Controllers\admin\master\UserProfileManagement->dashboard()
+#8 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->index()
+#9 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+#10 C:\xampp\htdocs\new-pro\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\new-pro\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-10-11 12:47:22 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`NULL` ASC, `create_profile`.`id` DESC, `auth_users`.`username` ASC' at line 4
+in SYSTEMPATH\Database\BaseConnection.php on line 647.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT `create_profile`.*, `auth_users`.`username` as `user_name`, `auth_users`.`email` as `user_email`, `create_profile`.`gender` AS `profile_gender`, `auth_users`.`telephone` as `user_phone`
+FROM `create_profile`
+RIGHT JOIN `auth_users` ON `auth_users`.`id` = `create_profile`.`user_id`
+ORDER BY `create_profile`.`id IS` `NULL` ASC, `create_profile`.`id` DESC, `auth_users`.`username` ASC', [], false)
+ 2 SYSTEMPATH\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\admin\master\UserProfileManagement.php(41): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\admin\master\UserProfileManagement.php(26): App\Controllers\admin\master\UserProfileManagement->dashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->index()
+ 7 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 12:48:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:48:33 --> Session Login Value: true
+INFO - 2025-10-11 12:48:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:48:49 --> Session Login Value: true
+ERROR - 2025-10-11 12:48:49 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 12:48:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:48:58 --> Session Login Value: true
+ERROR - 2025-10-11 12:48:58 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 12:49:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:49:03 --> Session Login Value: true
+ERROR - 2025-10-11 12:49:03 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 12:49:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:49:10 --> Session Login Value: true
+ERROR - 2025-10-11 12:49:10 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 12:49:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:49:17 --> Session Login Value: true
+ERROR - 2025-10-11 12:49:18 --> Error in profile_management: Profile not found.
+CRITICAL - 2025-10-11 12:49:18 --> Profile not found.
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 97.
+ 1 SYSTEMPATH\CodeIgniter.php(942): App\Controllers\admin\master\UserProfileManagement->profile_management('14')
+ 2 SYSTEMPATH\CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin\master\UserProfileManagement))
+ 3 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 12:50:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 12:50:56 --> Session Login Value: true
+INFO - 2025-10-11 13:01:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:01:54 --> Session Login Value: true
+INFO - 2025-10-11 13:02:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:02:14 --> Session Login Value: true
+ERROR - 2025-10-11 13:02:14 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 13:02:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:02:19 --> Session Login Value: true
+INFO - 2025-10-11 13:02:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:02:22 --> Session Login Value: true
+ERROR - 2025-10-11 13:02:22 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 13:02:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:02:29 --> Session Login Value: true
+ERROR - 2025-10-11 13:02:29 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 13:02:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:02:41 --> Session Login Value: true
+ERROR - 2025-10-11 13:02:41 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 13:02:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:02:48 --> Session Login Value: true
+ERROR - 2025-10-11 13:02:48 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 13:02:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:02:54 --> Session Login Value: true
+ERROR - 2025-10-11 13:02:54 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 13:03:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:03:02 --> Session Login Value: true
+ERROR - 2025-10-11 13:03:02 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 13:03:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 13:03:06 --> Session Login Value: true
+ERROR - 2025-10-11 13:03:06 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 13:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 15:41:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:41:51 --> Session Login Value: null
+INFO - 2025-10-11 15:41:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 15:54:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 15:54:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:54:55 --> Session Login Value: true
+INFO - 2025-10-11 15:54:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:54:55 --> Session Login Value: true
+INFO - 2025-10-11 15:54:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:54:56 --> Session Login Value: true
+CRITICAL - 2025-10-11 15:54:56 --> syntax error, unexpected token "..."
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 400.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(291): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\new-pro\\app\\Controllers\\admin\\master\\UserProfileManagement.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(269): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 4 SYSTEMPATH\CodeIgniter.php(900): class_exists('\\App\\Controllers\\admin\\master\\UserProfileManagement', true)
+ 5 SYSTEMPATH\CodeIgniter.php(489): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 15:55:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:55:02 --> Session Login Value: true
+INFO - 2025-10-11 15:55:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:55:03 --> Session Login Value: true
+INFO - 2025-10-11 15:55:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:55:05 --> Session Login Value: true
+CRITICAL - 2025-10-11 15:55:05 --> syntax error, unexpected token "..."
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 400.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(291): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\new-pro\\app\\Controllers\\admin\\master\\UserProfileManagement.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(269): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 4 SYSTEMPATH\CodeIgniter.php(900): class_exists('\\App\\Controllers\\admin\\master\\UserProfileManagement', true)
+ 5 SYSTEMPATH\CodeIgniter.php(489): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 15:56:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:56:20 --> Session Login Value: true
+CRITICAL - 2025-10-11 15:56:20 --> syntax error, unexpected token "..."
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 402.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(291): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\new-pro\\app\\Controllers\\admin\\master\\UserProfileManagement.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(269): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 4 SYSTEMPATH\CodeIgniter.php(900): class_exists('\\App\\Controllers\\admin\\master\\UserProfileManagement', true)
+ 5 SYSTEMPATH\CodeIgniter.php(489): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 15:56:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:56:21 --> Session Login Value: true
+CRITICAL - 2025-10-11 15:56:21 --> syntax error, unexpected token "..."
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 402.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(291): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\new-pro\\app\\Controllers\\admin\\master\\UserProfileManagement.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(269): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 4 SYSTEMPATH\CodeIgniter.php(900): class_exists('\\App\\Controllers\\admin\\master\\UserProfileManagement', true)
+ 5 SYSTEMPATH\CodeIgniter.php(489): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 15:56:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:56:22 --> Session Login Value: true
+CRITICAL - 2025-10-11 15:56:22 --> syntax error, unexpected token "..."
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 402.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(291): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\new-pro\\app\\Controllers\\admin\\master\\UserProfileManagement.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(269): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 4 SYSTEMPATH\CodeIgniter.php(900): class_exists('\\App\\Controllers\\admin\\master\\UserProfileManagement', true)
+ 5 SYSTEMPATH\CodeIgniter.php(489): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 15:56:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:56:22 --> Session Login Value: true
+CRITICAL - 2025-10-11 15:56:22 --> syntax error, unexpected token "..."
+in APPPATH\Controllers\admin\master\UserProfileManagement.php on line 402.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(291): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\new-pro\\app\\Controllers\\admin\\master\\UserProfileManagement.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(269): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin\\master\\UserProfileManagement')
+ 4 SYSTEMPATH\CodeIgniter.php(900): class_exists('\\App\\Controllers\\admin\\master\\UserProfileManagement', true)
+ 5 SYSTEMPATH\CodeIgniter.php(489): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+INFO - 2025-10-11 15:58:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:58:09 --> Session Login Value: true
+INFO - 2025-10-11 15:58:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:58:14 --> Session Login Value: true
+ERROR - 2025-10-11 15:58:14 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 15:58:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:58:15 --> Session Login Value: true
+INFO - 2025-10-11 15:58:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:58:16 --> Session Login Value: true
+ERROR - 2025-10-11 15:58:16 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 15:58:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:58:16 --> Session Login Value: true
+INFO - 2025-10-11 15:58:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 15:58:16 --> Session Login Value: true
+ERROR - 2025-10-11 15:58:17 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:00:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:00:47 --> Session Login Value: true
+ERROR - 2025-10-11 16:00:47 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:00:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:00:54 --> Session Login Value: true
+INFO - 2025-10-11 16:00:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:00:54 --> Session Login Value: true
+ERROR - 2025-10-11 16:00:54 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:00:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:00:55 --> Session Login Value: true
+INFO - 2025-10-11 16:00:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:00:55 --> Session Login Value: true
+ERROR - 2025-10-11 16:00:55 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:02:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:01 --> Session Login Value: true
+ERROR - 2025-10-11 16:02:02 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:02:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:02 --> Session Login Value: true
+ERROR - 2025-10-11 16:02:02 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:16 --> Session Login Value: true
+ERROR - 2025-10-11 16:02:16 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:02:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:18 --> Session Login Value: true
+INFO - 2025-10-11 16:02:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:18 --> Session Login Value: true
+ERROR - 2025-10-11 16:02:18 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:02:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:25 --> Session Login Value: true
+ERROR - 2025-10-11 16:02:25 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:02:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:27 --> Session Login Value: true
+INFO - 2025-10-11 16:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:30 --> Session Login Value: true
+ERROR - 2025-10-11 16:02:30 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:32 --> Session Login Value: true
+INFO - 2025-10-11 16:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:32 --> Session Login Value: true
+ERROR - 2025-10-11 16:02:32 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:02:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:02:53 --> Session Login Value: true
+INFO - 2025-10-11 16:03:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:03:03 --> Session Login Value: true
+ERROR - 2025-10-11 16:03:03 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:03:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:03:05 --> Session Login Value: true
+INFO - 2025-10-11 16:03:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:03:05 --> Session Login Value: true
+ERROR - 2025-10-11 16:03:05 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:03:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:03:24 --> Session Login Value: true
+ERROR - 2025-10-11 16:03:24 --> Banner image not found: C:\xampp\htdocs\new-pro\public\1754418016_60420a505de645c27af5.jpg
+INFO - 2025-10-11 16:27:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:28:02 --> CSRF token verified.
+INFO - 2025-10-11 16:28:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:28:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:28:11 --> CSRF token verified.
+INFO - 2025-10-11 16:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:28:12 --> Mutual connections for user 8: Array
+(
+)
+
+DEBUG - 2025-10-11 16:28:12 --> Excluding profiles: Array
+(
+    [0] => 2
+    [1] => 4
+    [2] => 5
+    [3] => 8
+)
+
+DEBUG - 2025-10-11 16:28:12 --> Total available profiles before filtering: 1
+DEBUG - 2025-10-11 16:28:12 --> Applied religious filters: Array
+(
+    [0] => Array
+        (
+            [namaz_frequency] => sdcscdscdsz
+        )
+
+    [1] => Array
+        (
+            [church_attendance] => scsdc
+        )
+
+    [2] => Array
+        (
+            [sub_caste] => cgcvhfgh
+        )
+
+    [3] => Array
+        (
+            [cast] => Kanikaran, Kanikkar
+        )
+
+)
+
+DEBUG - 2025-10-11 16:28:12 --> Showing 0 profiles after filtering
+INFO - 2025-10-11 16:28:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:29:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:29:50 --> Mutual connections for user 8: Array
+(
+)
+
+DEBUG - 2025-10-11 16:29:50 --> Excluding profiles: Array
+(
+    [0] => 2
+    [1] => 4
+    [2] => 5
+    [3] => 8
+)
+
+DEBUG - 2025-10-11 16:29:50 --> Total available profiles before filtering: 1
+DEBUG - 2025-10-11 16:29:50 --> Applied religious filters: Array
+(
+    [0] => Array
+        (
+            [namaz_frequency] => sdcscdscdsz
+        )
+
+    [1] => Array
+        (
+            [church_attendance] => scsdc
+        )
+
+    [2] => Array
+        (
+            [sub_caste] => cgcvhfgh
+        )
+
+    [3] => Array
+        (
+            [cast] => Kanikaran, Kanikkar
+        )
+
+)
+
+DEBUG - 2025-10-11 16:29:50 --> Showing 0 profiles after filtering
+INFO - 2025-10-11 16:29:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:30:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:31:22 --> CSRF token verified.
+INFO - 2025-10-11 16:31:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:31:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:31:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:31:25 --> Mutual connections for user 8: Array
+(
+)
+
+DEBUG - 2025-10-11 16:31:25 --> Excluding profiles: Array
+(
+    [0] => 2
+    [1] => 4
+    [2] => 5
+    [3] => 8
+)
+
+DEBUG - 2025-10-11 16:31:25 --> Total available profiles before filtering: 1
+DEBUG - 2025-10-11 16:31:25 --> Applied religious filters: Array
+(
+    [0] => Array
+        (
+            [namaz_frequency] => sdcscdscdsz
+        )
+
+    [1] => Array
+        (
+            [church_attendance] => scsdc
+        )
+
+    [2] => Array
+        (
+            [sub_caste] => cgcvhfgh
+        )
+
+    [3] => Array
+        (
+            [cast] => Brahmin – Iyengar
+        )
+
+)
+
+DEBUG - 2025-10-11 16:31:25 --> Showing 0 profiles after filtering
+INFO - 2025-10-11 16:32:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:32:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:32:55 --> CSRF token verified.
+INFO - 2025-10-11 16:32:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:32:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:33:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:33:00 --> Mutual connections for user 8: Array
+(
+)
+
+DEBUG - 2025-10-11 16:33:00 --> Excluding profiles: Array
+(
+    [0] => 2
+    [1] => 4
+    [2] => 5
+    [3] => 8
+)
+
+DEBUG - 2025-10-11 16:33:00 --> Total available profiles before filtering: 1
+DEBUG - 2025-10-11 16:33:00 --> Applied religious filters: Array
+(
+    [0] => Array
+        (
+            [namaz_frequency] => sdcscdscdsz
+        )
+
+    [1] => Array
+        (
+            [church_attendance] => scsdc
+        )
+
+    [2] => Array
+        (
+            [sub_caste] => cgcvhfgh
+        )
+
+    [3] => Array
+        (
+            [cast] => Brahmin – Iyengar
+        )
+
+)
+
+DEBUG - 2025-10-11 16:33:00 --> Showing 1 profiles after filtering
+INFO - 2025-10-11 16:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:33:04 --> view_profile called with ID: 9
+DEBUG - 2025-10-11 16:33:04 --> Session data: Array
+(
+    [__ci_last_regenerate] => 1760200375
+    [_ci_previous_url] => http://localhost/new-pro/public/dashboard
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+DEBUG - 2025-10-11 16:33:04 --> View data: Array
+(
+    [session] => CodeIgniter\Session\Session Object
+        (
+            [driver:protected] => CodeIgniter\Session\Handlers\FileHandler Object
+                (
+                    [fingerprint:protected] => 16ca226929b1afd59ffcceaf4ca2c852
+                    [lock:protected] => 
+                    [cookiePrefix:protected] => 
+                    [cookieDomain:protected] => 
+                    [cookiePath:protected] => /
+                    [cookieSecure:protected] => 
+                    [cookieName:protected] => ci_session
+                    [matchIP:protected] => 
+                    [sessionID:protected] => hv5ge0n1utlfjjinvltlbol6al9gs1b0
+                    [savePath:protected] => C:\xampp\htdocs\new-pro\writable\session
+                    [ipAddress:protected] => ::1
+                    [logger:protected] => CodeIgniter\Log\Logger Object
+                        (
+                            [logLevels:protected] => Array
+                                (
+                                    [emergency] => 1
+                                    [alert] => 2
+                                    [critical] => 3
+                                    [error] => 4
+                                    [warning] => 5
+                                    [notice] => 6
+                                    [info] => 7
+                                    [debug] => 8
+                                )
+
+                            [loggableLevels:protected] => Array
+                                (
+                                    [0] => emergency
+                                    [1] => alert
+                                    [2] => critical
+                                    [3] => error
+                                    [4] => warning
+                                    [5] => notice
+                                    [6] => info
+                                    [7] => debug
+                                    [8] => 
+                                )
+
+                            [filePermissions:protected] => 420
+                            [dateFormat:protected] => Y-m-d H:i:s
+                            [fileExt:protected] => 
+                            [handlers:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                        (
+                                            [handles:protected] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [dateFormat:protected] => Y-m-d H:i:s
+                                            [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                            [fileExtension:protected] => log
+                                            [filePermissions:protected] => 420
+                                        )
+
+                                )
+
+                            [handlerConfig:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                        (
+                                            [handles] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [fileExtension] => 
+                                            [filePermissions] => 420
+                                            [path] => 
+                                        )
+
+                                )
+
+                            [logCache] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [level] => info
+                                            [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => view_profile called with ID: 9
+                                        )
+
+                                    [2] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1760200375
+    [_ci_previous_url] => http://localhost/new-pro/public/dashboard
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+                                        )
+
+                                )
+
+                            [cacheLogs:protected] => 1
+                        )
+
+                    [fileHandle:protected] => Resource id #137
+                    [filePath:protected] => C:\xampp\htdocs\new-pro\writable\session/ci_session
+                    [fileNew:protected] => 
+                    [sessionIDRegex:protected] => [0-9a-v]{32}
+                )
+
+            [sessionDriverName:protected] => 
+            [sessionCookieName:protected] => ci_session
+            [sessionExpiration:protected] => 7200
+            [sessionSavePath:protected] => 
+            [sessionMatchIP:protected] => 
+            [sessionTimeToUpdate:protected] => 300
+            [sessionRegenerateDestroy:protected] => 
+            [cookie:protected] => CodeIgniter\Cookie\Cookie Object
+                (
+                    [prefix:protected] => 
+                    [name:protected] => ci_session
+                    [value:protected] => 
+                    [expires:protected] => 1760207584
+                    [path:protected] => /
+                    [domain:protected] => 
+                    [secure:protected] => 
+                    [httponly:protected] => 1
+                    [samesite:protected] => Lax
+                    [raw:protected] => 
+                )
+
+            [cookieDomain:protected] => 
+            [cookiePath:protected] => /
+            [cookieSecure:protected] => 
+            [cookieSameSite:protected] => lax
+            [sidRegexp:protected] => [0-9a-v]{32}
+            [config:protected] => Config\Session Object
+                (
+                    [driver] => CodeIgniter\Session\Handlers\FileHandler
+                    [cookieName] => ci_session
+                    [expiration] => 7200
+                    [savePath] => C:\xampp\htdocs\new-pro\writable\session
+                    [matchIP] => 
+                    [timeToUpdate] => 300
+                    [regenerateDestroy] => 
+                    [DBGroup] => 
+                )
+
+            [logger:protected] => CodeIgniter\Log\Logger Object
+                (
+                    [logLevels:protected] => Array
+                        (
+                            [emergency] => 1
+                            [alert] => 2
+                            [critical] => 3
+                            [error] => 4
+                            [warning] => 5
+                            [notice] => 6
+                            [info] => 7
+                            [debug] => 8
+                        )
+
+                    [loggableLevels:protected] => Array
+                        (
+                            [0] => emergency
+                            [1] => alert
+                            [2] => critical
+                            [3] => error
+                            [4] => warning
+                            [5] => notice
+                            [6] => info
+                            [7] => debug
+                            [8] => 
+                        )
+
+                    [filePermissions:protected] => 420
+                    [dateFormat:protected] => Y-m-d H:i:s
+                    [fileExt:protected] => 
+                    [handlers:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                (
+                                    [handles:protected] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [dateFormat:protected] => Y-m-d H:i:s
+                                    [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                    [fileExtension:protected] => log
+                                    [filePermissions:protected] => 420
+                                )
+
+                        )
+
+                    [handlerConfig:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                (
+                                    [handles] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [fileExtension] => 
+                                    [filePermissions] => 420
+                                    [path] => 
+                                )
+
+                        )
+
+                    [logCache] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [level] => info
+                                    [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                )
+
+                            [1] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => view_profile called with ID: 9
+                                )
+
+                            [2] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1760200375
+    [_ci_previous_url] => http://localhost/new-pro/public/dashboard
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+                                )
+
+                        )
+
+                    [cacheLogs:protected] => 1
+                )
+
+        )
+
+    [uri] => CodeIgniter\HTTP\SiteURI Object
+        (
+            [uriString:protected] => 
+            [baseURL:CodeIgniter\HTTP\URI:private] => 
+            [segments:protected] => Array
+                (
+                    [0] => view_profile
+                    [1] => 9
+                )
+
+            [scheme:protected] => http
+            [user:protected] => 
+            [password:protected] => 
+            [host:protected] => localhost
+            [port:protected] => 
+            [path:protected] => /new-pro/public/view_profile/9
+            [fragment:protected] => 
+            [query:protected] => Array
+                (
+                )
+
+            [defaultPorts:protected] => Array
+                (
+                    [http] => 80
+                    [https] => 443
+                    [ftp] => 21
+                    [sftp] => 22
+                )
+
+            [showPassword:protected] => 
+            [silent:protected] => 
+            [rawQueryString:protected] => 
+            [baseURL:CodeIgniter\HTTP\SiteURI:private] => CodeIgniter\HTTP\URI Object
+                (
+                    [uriString:protected] => 
+                    [baseURL:CodeIgniter\HTTP\URI:private] => 
+                    [segments:protected] => Array
+                        (
+                            [0] => new-pro
+                            [1] => public
+                        )
+
+                    [scheme:protected] => http
+                    [user:protected] => 
+                    [password:protected] => 
+                    [host:protected] => localhost
+                    [port:protected] => 
+                    [path:protected] => /new-pro/public/
+                    [fragment:protected] => 
+                    [query:protected] => Array
+                        (
+                        )
+
+                    [defaultPorts:protected] => Array
+                        (
+                            [http] => 80
+                            [https] => 443
+                            [ftp] => 21
+                            [sftp] => 22
+                        )
+
+                    [showPassword:protected] => 
+                    [silent:protected] => 
+                    [rawQueryString:protected] => 
+                )
+
+            [basePathWithoutIndexPage:CodeIgniter\HTTP\SiteURI:private] => /new-pro/public/
+            [indexPage:CodeIgniter\HTTP\SiteURI:private] => 
+            [baseSegments:CodeIgniter\HTTP\SiteURI:private] => Array
+                (
+                    [0] => new-pro
+                    [1] => public
+                )
+
+            [routePath:CodeIgniter\HTTP\SiteURI:private] => view_profile/9
+        )
+
+    [title] => View Profile
+    [user_id] => 8
+    [username] => Pavithra Kannan
+    [profile] => stdClass Object
+        (
+            [id] => 9
+            [user_id] => 9
+            [matrimony_id] => DIJS: 9
+            [name] => 
+            [fathername] => zxz
+            [mothername] => kangam
+            [mothername1] => 
+            [email] => pavithraakannann@gmail.com
+            [mobileno] => 0877859196
+            [gender] => Male
+            [education] => 10th
+            [city] => chennai
+            [password] => 
+            [placeofbirth] => 
+            [hours] => 0
+            [mintues] => 0
+            [shift] => 
+            [rasi] => Thulam (Libra)
+            [nachatiram] => vcffbvnbvn
+            [cast] => Aranadan
+            [gowthram] => vcbfnbghn
+            [skincolor] => Fair
+            [feet] => 10
+            [cm] => 0
+            [weight] => 52
+            [bloodgroup] => b-
+            [religion] => Hindu
+            [community] => 
+            [mothertongue] => vbcvbv
+            [materialstatus] => Unmarried
+            [willing] => 
+            [languagespeak] => 
+            [languagewrite] => 
+            [fatheroccupation] => BJBKB
+            [fatherlocation] => 
+            [motheroccupation] => BJBKM
+            [motherlocation] => 
+            [brothername] => 
+            [brotheroccupation] => 
+            [brotherlocation] => 
+            [sistername] => 
+            [sisteroccupation] => 
+            [sisterlocation] => 
+            [created_on] => 2025-08-20 11:11:29
+            [updated_on] => 2025-10-08 01:52:49
+            [age] => 4
+            [address] => 11/4 5th street padipudu nagar Anna nagar west extension 
+            [image] => 1755688289_0537cc439fe6236d98f1.jpg
+            [upload_secimage] => 1755687872_f46c52e53ed5c1416b38.jpg
+            [upload_thirdimage] => 1755687872_f46c52e53ed5c1416b38.jpg
+            [visibility] => Accepted
+            [fathername1] => 
+            [sub_caste] => cgcvhfgh
+            [asset] => Own Business
+            [assetdetail] => scsdcsd
+            [familytype] => Joint Family
+            [first_name] => Pavithra
+            [last_name] => Pavithra
+            [country] => India
+            [state] => Tamilnadu
+            [citizenship] => x cx cx cx 
+            [physcial_status] => Physically Challenged
+            [dob] => 2021-02-02
+            [education_detail] => sxzxc
+            [employed_in] => Business
+            [number_of_brothers] => 2
+            [number_of_brothers_married] => 
+            [number_of_sisters_married] => 
+            [number_of_sisters] => 2
+            [occupation] =>  10000
+            [company_business] => sadsc
+            [annual_income] => sdcds
+            [namaz_frequency] => sdcscdscdsz
+            [church_attendance] => scsdc
+            [upload_jadhagam] => 1755688289_7250ee98335d09981009.jpg
+            [upload_navamsam_kattam] => 1755688289_c178832d8dbbc704aa77.jpg
+        )
+
+    [userProfileId] => 8
+    [hasProfile] => 1
+)
+
+INFO - 2025-10-11 16:33:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:33:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 16:33:17 --> view_profile called with ID: 9
+DEBUG - 2025-10-11 16:33:17 --> Session data: Array
+(
+    [__ci_last_regenerate] => 1760200375
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+DEBUG - 2025-10-11 16:33:17 --> View data: Array
+(
+    [session] => CodeIgniter\Session\Session Object
+        (
+            [driver:protected] => CodeIgniter\Session\Handlers\FileHandler Object
+                (
+                    [fingerprint:protected] => ec0bf80e1d9cd36fb87a3cadcff6a2c1
+                    [lock:protected] => 
+                    [cookiePrefix:protected] => 
+                    [cookieDomain:protected] => 
+                    [cookiePath:protected] => /
+                    [cookieSecure:protected] => 
+                    [cookieName:protected] => ci_session
+                    [matchIP:protected] => 
+                    [sessionID:protected] => hv5ge0n1utlfjjinvltlbol6al9gs1b0
+                    [savePath:protected] => C:\xampp\htdocs\new-pro\writable\session
+                    [ipAddress:protected] => ::1
+                    [logger:protected] => CodeIgniter\Log\Logger Object
+                        (
+                            [logLevels:protected] => Array
+                                (
+                                    [emergency] => 1
+                                    [alert] => 2
+                                    [critical] => 3
+                                    [error] => 4
+                                    [warning] => 5
+                                    [notice] => 6
+                                    [info] => 7
+                                    [debug] => 8
+                                )
+
+                            [loggableLevels:protected] => Array
+                                (
+                                    [0] => emergency
+                                    [1] => alert
+                                    [2] => critical
+                                    [3] => error
+                                    [4] => warning
+                                    [5] => notice
+                                    [6] => info
+                                    [7] => debug
+                                    [8] => 
+                                )
+
+                            [filePermissions:protected] => 420
+                            [dateFormat:protected] => Y-m-d H:i:s
+                            [fileExt:protected] => 
+                            [handlers:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                        (
+                                            [handles:protected] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [dateFormat:protected] => Y-m-d H:i:s
+                                            [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                            [fileExtension:protected] => log
+                                            [filePermissions:protected] => 420
+                                        )
+
+                                )
+
+                            [handlerConfig:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                        (
+                                            [handles] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [fileExtension] => 
+                                            [filePermissions] => 420
+                                            [path] => 
+                                        )
+
+                                )
+
+                            [logCache] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [level] => info
+                                            [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => view_profile called with ID: 9
+                                        )
+
+                                    [2] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1760200375
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+                                        )
+
+                                )
+
+                            [cacheLogs:protected] => 1
+                        )
+
+                    [fileHandle:protected] => Resource id #137
+                    [filePath:protected] => C:\xampp\htdocs\new-pro\writable\session/ci_session
+                    [fileNew:protected] => 
+                    [sessionIDRegex:protected] => [0-9a-v]{32}
+                )
+
+            [sessionDriverName:protected] => 
+            [sessionCookieName:protected] => ci_session
+            [sessionExpiration:protected] => 7200
+            [sessionSavePath:protected] => 
+            [sessionMatchIP:protected] => 
+            [sessionTimeToUpdate:protected] => 300
+            [sessionRegenerateDestroy:protected] => 
+            [cookie:protected] => CodeIgniter\Cookie\Cookie Object
+                (
+                    [prefix:protected] => 
+                    [name:protected] => ci_session
+                    [value:protected] => 
+                    [expires:protected] => 1760207597
+                    [path:protected] => /
+                    [domain:protected] => 
+                    [secure:protected] => 
+                    [httponly:protected] => 1
+                    [samesite:protected] => Lax
+                    [raw:protected] => 
+                )
+
+            [cookieDomain:protected] => 
+            [cookiePath:protected] => /
+            [cookieSecure:protected] => 
+            [cookieSameSite:protected] => lax
+            [sidRegexp:protected] => [0-9a-v]{32}
+            [config:protected] => Config\Session Object
+                (
+                    [driver] => CodeIgniter\Session\Handlers\FileHandler
+                    [cookieName] => ci_session
+                    [expiration] => 7200
+                    [savePath] => C:\xampp\htdocs\new-pro\writable\session
+                    [matchIP] => 
+                    [timeToUpdate] => 300
+                    [regenerateDestroy] => 
+                    [DBGroup] => 
+                )
+
+            [logger:protected] => CodeIgniter\Log\Logger Object
+                (
+                    [logLevels:protected] => Array
+                        (
+                            [emergency] => 1
+                            [alert] => 2
+                            [critical] => 3
+                            [error] => 4
+                            [warning] => 5
+                            [notice] => 6
+                            [info] => 7
+                            [debug] => 8
+                        )
+
+                    [loggableLevels:protected] => Array
+                        (
+                            [0] => emergency
+                            [1] => alert
+                            [2] => critical
+                            [3] => error
+                            [4] => warning
+                            [5] => notice
+                            [6] => info
+                            [7] => debug
+                            [8] => 
+                        )
+
+                    [filePermissions:protected] => 420
+                    [dateFormat:protected] => Y-m-d H:i:s
+                    [fileExt:protected] => 
+                    [handlers:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                (
+                                    [handles:protected] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [dateFormat:protected] => Y-m-d H:i:s
+                                    [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                    [fileExtension:protected] => log
+                                    [filePermissions:protected] => 420
+                                )
+
+                        )
+
+                    [handlerConfig:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                (
+                                    [handles] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [fileExtension] => 
+                                    [filePermissions] => 420
+                                    [path] => 
+                                )
+
+                        )
+
+                    [logCache] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [level] => info
+                                    [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                )
+
+                            [1] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => view_profile called with ID: 9
+                                )
+
+                            [2] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1760200375
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+                                )
+
+                        )
+
+                    [cacheLogs:protected] => 1
+                )
+
+        )
+
+    [uri] => CodeIgniter\HTTP\SiteURI Object
+        (
+            [uriString:protected] => 
+            [baseURL:CodeIgniter\HTTP\URI:private] => 
+            [segments:protected] => Array
+                (
+                    [0] => view_profile
+                    [1] => 9
+                )
+
+            [scheme:protected] => http
+            [user:protected] => 
+            [password:protected] => 
+            [host:protected] => localhost
+            [port:protected] => 
+            [path:protected] => /new-pro/public/view_profile/9
+            [fragment:protected] => 
+            [query:protected] => Array
+                (
+                )
+
+            [defaultPorts:protected] => Array
+                (
+                    [http] => 80
+                    [https] => 443
+                    [ftp] => 21
+                    [sftp] => 22
+                )
+
+            [showPassword:protected] => 
+            [silent:protected] => 
+            [rawQueryString:protected] => 
+            [baseURL:CodeIgniter\HTTP\SiteURI:private] => CodeIgniter\HTTP\URI Object
+                (
+                    [uriString:protected] => 
+                    [baseURL:CodeIgniter\HTTP\URI:private] => 
+                    [segments:protected] => Array
+                        (
+                            [0] => new-pro
+                            [1] => public
+                        )
+
+                    [scheme:protected] => http
+                    [user:protected] => 
+                    [password:protected] => 
+                    [host:protected] => localhost
+                    [port:protected] => 
+                    [path:protected] => /new-pro/public/
+                    [fragment:protected] => 
+                    [query:protected] => Array
+                        (
+                        )
+
+                    [defaultPorts:protected] => Array
+                        (
+                            [http] => 80
+                            [https] => 443
+                            [ftp] => 21
+                            [sftp] => 22
+                        )
+
+                    [showPassword:protected] => 
+                    [silent:protected] => 
+                    [rawQueryString:protected] => 
+                )
+
+            [basePathWithoutIndexPage:CodeIgniter\HTTP\SiteURI:private] => /new-pro/public/
+            [indexPage:CodeIgniter\HTTP\SiteURI:private] => 
+            [baseSegments:CodeIgniter\HTTP\SiteURI:private] => Array
+                (
+                    [0] => new-pro
+                    [1] => public
+                )
+
+            [routePath:CodeIgniter\HTTP\SiteURI:private] => view_profile/9
+        )
+
+    [title] => View Profile
+    [user_id] => 8
+    [username] => Pavithra Kannan
+    [profile] => stdClass Object
+        (
+            [id] => 9
+            [user_id] => 9
+            [matrimony_id] => DIJS: 9
+            [name] => 
+            [fathername] => zxz
+            [mothername] => kangam
+            [mothername1] => 
+            [email] => pavithraakannann@gmail.com
+            [mobileno] => 0877859196
+            [gender] => Male
+            [education] => 10th
+            [city] => chennai
+            [password] => 
+            [placeofbirth] => 
+            [hours] => 0
+            [mintues] => 0
+            [shift] => 
+            [rasi] => Thulam (Libra)
+            [nachatiram] => vcffbvnbvn
+            [cast] => Aranadan
+            [gowthram] => vcbfnbghn
+            [skincolor] => Fair
+            [feet] => 10
+            [cm] => 0
+            [weight] => 52
+            [bloodgroup] => b-
+            [religion] => Hindu
+            [community] => 
+            [mothertongue] => vbcvbv
+            [materialstatus] => Unmarried
+            [willing] => 
+            [languagespeak] => 
+            [languagewrite] => 
+            [fatheroccupation] => BJBKB
+            [fatherlocation] => 
+            [motheroccupation] => BJBKM
+            [motherlocation] => 
+            [brothername] => 
+            [brotheroccupation] => 
+            [brotherlocation] => 
+            [sistername] => 
+            [sisteroccupation] => 
+            [sisterlocation] => 
+            [created_on] => 2025-08-20 11:11:29
+            [updated_on] => 2025-10-08 01:52:49
+            [age] => 4
+            [address] => 11/4 5th street padipudu nagar Anna nagar west extension 
+            [image] => 1755688289_0537cc439fe6236d98f1.jpg
+            [upload_secimage] => 1755687872_f46c52e53ed5c1416b38.jpg
+            [upload_thirdimage] => 1755687872_f46c52e53ed5c1416b38.jpg
+            [visibility] => Accepted
+            [fathername1] => 
+            [sub_caste] => cgcvhfgh
+            [asset] => Own Business
+            [assetdetail] => scsdcsd
+            [familytype] => Joint Family
+            [first_name] => Pavithra
+            [last_name] => Pavithra
+            [country] => India
+            [state] => Tamilnadu
+            [citizenship] => x cx cx cx 
+            [physcial_status] => Physically Challenged
+            [dob] => 2021-02-02
+            [education_detail] => sxzxc
+            [employed_in] => Business
+            [number_of_brothers] => 2
+            [number_of_brothers_married] => 
+            [number_of_sisters_married] => 
+            [number_of_sisters] => 2
+            [occupation] =>  10000
+            [company_business] => sadsc
+            [annual_income] => sdcds
+            [namaz_frequency] => sdcscdscdsz
+            [church_attendance] => scsdc
+            [upload_jadhagam] => 1755688289_7250ee98335d09981009.jpg
+            [upload_navamsam_kattam] => 1755688289_c178832d8dbbc704aa77.jpg
+        )
+
+    [userProfileId] => 8
+    [hasProfile] => 1
+)
+
+INFO - 2025-10-11 16:33:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 16:35:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 17:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 17:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 17:02:17 --> view_profile called with ID: 9
+DEBUG - 2025-10-11 17:02:18 --> Session data: Array
+(
+    [__ci_last_regenerate] => 1760202135
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+DEBUG - 2025-10-11 17:02:18 --> View data: Array
+(
+    [session] => CodeIgniter\Session\Session Object
+        (
+            [driver:protected] => CodeIgniter\Session\Handlers\FileHandler Object
+                (
+                    [fingerprint:protected] => 23f44aef129e32c5ed473ec6b41b3b0d
+                    [lock:protected] => 
+                    [cookiePrefix:protected] => 
+                    [cookieDomain:protected] => 
+                    [cookiePath:protected] => /
+                    [cookieSecure:protected] => 
+                    [cookieName:protected] => ci_session
+                    [matchIP:protected] => 
+                    [sessionID:protected] => hv5ge0n1utlfjjinvltlbol6al9gs1b0
+                    [savePath:protected] => C:\xampp\htdocs\new-pro\writable\session
+                    [ipAddress:protected] => ::1
+                    [logger:protected] => CodeIgniter\Log\Logger Object
+                        (
+                            [logLevels:protected] => Array
+                                (
+                                    [emergency] => 1
+                                    [alert] => 2
+                                    [critical] => 3
+                                    [error] => 4
+                                    [warning] => 5
+                                    [notice] => 6
+                                    [info] => 7
+                                    [debug] => 8
+                                )
+
+                            [loggableLevels:protected] => Array
+                                (
+                                    [0] => emergency
+                                    [1] => alert
+                                    [2] => critical
+                                    [3] => error
+                                    [4] => warning
+                                    [5] => notice
+                                    [6] => info
+                                    [7] => debug
+                                    [8] => 
+                                )
+
+                            [filePermissions:protected] => 420
+                            [dateFormat:protected] => Y-m-d H:i:s
+                            [fileExt:protected] => 
+                            [handlers:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                        (
+                                            [handles:protected] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [dateFormat:protected] => Y-m-d H:i:s
+                                            [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                            [fileExtension:protected] => log
+                                            [filePermissions:protected] => 420
+                                        )
+
+                                )
+
+                            [handlerConfig:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                        (
+                                            [handles] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [fileExtension] => 
+                                            [filePermissions] => 420
+                                            [path] => 
+                                        )
+
+                                )
+
+                            [logCache] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [level] => info
+                                            [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => view_profile called with ID: 9
+                                        )
+
+                                    [2] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1760202135
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+                                        )
+
+                                )
+
+                            [cacheLogs:protected] => 1
+                        )
+
+                    [fileHandle:protected] => Resource id #137
+                    [filePath:protected] => C:\xampp\htdocs\new-pro\writable\session/ci_session
+                    [fileNew:protected] => 
+                    [sessionIDRegex:protected] => [0-9a-v]{32}
+                )
+
+            [sessionDriverName:protected] => 
+            [sessionCookieName:protected] => ci_session
+            [sessionExpiration:protected] => 7200
+            [sessionSavePath:protected] => 
+            [sessionMatchIP:protected] => 
+            [sessionTimeToUpdate:protected] => 300
+            [sessionRegenerateDestroy:protected] => 
+            [cookie:protected] => CodeIgniter\Cookie\Cookie Object
+                (
+                    [prefix:protected] => 
+                    [name:protected] => ci_session
+                    [value:protected] => 
+                    [expires:protected] => 1760209335
+                    [path:protected] => /
+                    [domain:protected] => 
+                    [secure:protected] => 
+                    [httponly:protected] => 1
+                    [samesite:protected] => Lax
+                    [raw:protected] => 
+                )
+
+            [cookieDomain:protected] => 
+            [cookiePath:protected] => /
+            [cookieSecure:protected] => 
+            [cookieSameSite:protected] => lax
+            [sidRegexp:protected] => [0-9a-v]{32}
+            [config:protected] => Config\Session Object
+                (
+                    [driver] => CodeIgniter\Session\Handlers\FileHandler
+                    [cookieName] => ci_session
+                    [expiration] => 7200
+                    [savePath] => C:\xampp\htdocs\new-pro\writable\session
+                    [matchIP] => 
+                    [timeToUpdate] => 300
+                    [regenerateDestroy] => 
+                    [DBGroup] => 
+                )
+
+            [logger:protected] => CodeIgniter\Log\Logger Object
+                (
+                    [logLevels:protected] => Array
+                        (
+                            [emergency] => 1
+                            [alert] => 2
+                            [critical] => 3
+                            [error] => 4
+                            [warning] => 5
+                            [notice] => 6
+                            [info] => 7
+                            [debug] => 8
+                        )
+
+                    [loggableLevels:protected] => Array
+                        (
+                            [0] => emergency
+                            [1] => alert
+                            [2] => critical
+                            [3] => error
+                            [4] => warning
+                            [5] => notice
+                            [6] => info
+                            [7] => debug
+                            [8] => 
+                        )
+
+                    [filePermissions:protected] => 420
+                    [dateFormat:protected] => Y-m-d H:i:s
+                    [fileExt:protected] => 
+                    [handlers:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                (
+                                    [handles:protected] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [dateFormat:protected] => Y-m-d H:i:s
+                                    [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                    [fileExtension:protected] => log
+                                    [filePermissions:protected] => 420
+                                )
+
+                        )
+
+                    [handlerConfig:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                (
+                                    [handles] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [fileExtension] => 
+                                    [filePermissions] => 420
+                                    [path] => 
+                                )
+
+                        )
+
+                    [logCache] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [level] => info
+                                    [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                )
+
+                            [1] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => view_profile called with ID: 9
+                                )
+
+                            [2] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1760202135
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+                                )
+
+                        )
+
+                    [cacheLogs:protected] => 1
+                )
+
+        )
+
+    [uri] => CodeIgniter\HTTP\SiteURI Object
+        (
+            [uriString:protected] => 
+            [baseURL:CodeIgniter\HTTP\URI:private] => 
+            [segments:protected] => Array
+                (
+                    [0] => view_profile
+                    [1] => 9
+                )
+
+            [scheme:protected] => http
+            [user:protected] => 
+            [password:protected] => 
+            [host:protected] => localhost
+            [port:protected] => 
+            [path:protected] => /new-pro/public/view_profile/9
+            [fragment:protected] => 
+            [query:protected] => Array
+                (
+                )
+
+            [defaultPorts:protected] => Array
+                (
+                    [http] => 80
+                    [https] => 443
+                    [ftp] => 21
+                    [sftp] => 22
+                )
+
+            [showPassword:protected] => 
+            [silent:protected] => 
+            [rawQueryString:protected] => 
+            [baseURL:CodeIgniter\HTTP\SiteURI:private] => CodeIgniter\HTTP\URI Object
+                (
+                    [uriString:protected] => 
+                    [baseURL:CodeIgniter\HTTP\URI:private] => 
+                    [segments:protected] => Array
+                        (
+                            [0] => new-pro
+                            [1] => public
+                        )
+
+                    [scheme:protected] => http
+                    [user:protected] => 
+                    [password:protected] => 
+                    [host:protected] => localhost
+                    [port:protected] => 
+                    [path:protected] => /new-pro/public/
+                    [fragment:protected] => 
+                    [query:protected] => Array
+                        (
+                        )
+
+                    [defaultPorts:protected] => Array
+                        (
+                            [http] => 80
+                            [https] => 443
+                            [ftp] => 21
+                            [sftp] => 22
+                        )
+
+                    [showPassword:protected] => 
+                    [silent:protected] => 
+                    [rawQueryString:protected] => 
+                )
+
+            [basePathWithoutIndexPage:CodeIgniter\HTTP\SiteURI:private] => /new-pro/public/
+            [indexPage:CodeIgniter\HTTP\SiteURI:private] => 
+            [baseSegments:CodeIgniter\HTTP\SiteURI:private] => Array
+                (
+                    [0] => new-pro
+                    [1] => public
+                )
+
+            [routePath:CodeIgniter\HTTP\SiteURI:private] => view_profile/9
+        )
+
+    [title] => View Profile
+    [user_id] => 8
+    [username] => Pavithra Kannan
+    [profile] => stdClass Object
+        (
+            [id] => 9
+            [user_id] => 9
+            [matrimony_id] => DIJS: 9
+            [name] => 
+            [fathername] => zxz
+            [mothername] => kangam
+            [mothername1] => 
+            [email] => pavithraakannann@gmail.com
+            [mobileno] => 0877859196
+            [gender] => Male
+            [education] => 10th
+            [city] => chennai
+            [password] => 
+            [placeofbirth] => 
+            [hours] => 0
+            [mintues] => 0
+            [shift] => 
+            [rasi] => Thulam (Libra)
+            [nachatiram] => vcffbvnbvn
+            [cast] => Aranadan
+            [gowthram] => vcbfnbghn
+            [skincolor] => Fair
+            [feet] => 10
+            [cm] => 0
+            [weight] => 52
+            [bloodgroup] => b-
+            [religion] => Hindu
+            [community] => 
+            [mothertongue] => vbcvbv
+            [materialstatus] => Unmarried
+            [willing] => 
+            [languagespeak] => 
+            [languagewrite] => 
+            [fatheroccupation] => BJBKB
+            [fatherlocation] => 
+            [motheroccupation] => BJBKM
+            [motherlocation] => 
+            [brothername] => 
+            [brotheroccupation] => 
+            [brotherlocation] => 
+            [sistername] => 
+            [sisteroccupation] => 
+            [sisterlocation] => 
+            [created_on] => 2025-08-20 11:11:29
+            [updated_on] => 2025-10-08 01:52:49
+            [age] => 4
+            [address] => 11/4 5th street padipudu nagar Anna nagar west extension 
+            [image] => 1755688289_0537cc439fe6236d98f1.jpg
+            [upload_secimage] => 1755687872_f46c52e53ed5c1416b38.jpg
+            [upload_thirdimage] => 1755687872_f46c52e53ed5c1416b38.jpg
+            [visibility] => Accepted
+            [fathername1] => 
+            [sub_caste] => cgcvhfgh
+            [asset] => Own Business
+            [assetdetail] => scsdcsd
+            [familytype] => Joint Family
+            [first_name] => Pavithra
+            [last_name] => Pavithra
+            [country] => India
+            [state] => Tamilnadu
+            [citizenship] => x cx cx cx 
+            [physcial_status] => Physically Challenged
+            [dob] => 2021-02-02
+            [education_detail] => sxzxc
+            [employed_in] => Business
+            [number_of_brothers] => 2
+            [number_of_brothers_married] => 
+            [number_of_sisters_married] => 
+            [number_of_sisters] => 2
+            [occupation] =>  10000
+            [company_business] => sadsc
+            [annual_income] => sdcds
+            [namaz_frequency] => sdcscdscdsz
+            [church_attendance] => scsdc
+            [upload_jadhagam] => 1755688289_7250ee98335d09981009.jpg
+            [upload_navamsam_kattam] => 1755688289_c178832d8dbbc704aa77.jpg
+        )
+
+    [userProfileId] => 8
+    [hasProfile] => 1
+)
+
+INFO - 2025-10-11 17:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 17:02:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 17:02:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 17:02:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 17:02:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 17:02:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 17:02:24 --> view_profile called with ID: 9
+DEBUG - 2025-10-11 17:02:24 --> Session data: Array
+(
+    [__ci_last_regenerate] => 1760202135
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+DEBUG - 2025-10-11 17:02:24 --> View data: Array
+(
+    [session] => CodeIgniter\Session\Session Object
+        (
+            [driver:protected] => CodeIgniter\Session\Handlers\FileHandler Object
+                (
+                    [fingerprint:protected] => 23f44aef129e32c5ed473ec6b41b3b0d
+                    [lock:protected] => 
+                    [cookiePrefix:protected] => 
+                    [cookieDomain:protected] => 
+                    [cookiePath:protected] => /
+                    [cookieSecure:protected] => 
+                    [cookieName:protected] => ci_session
+                    [matchIP:protected] => 
+                    [sessionID:protected] => 05jonlbpugaq6u2l793dp8t0hfmkquct
+                    [savePath:protected] => C:\xampp\htdocs\new-pro\writable\session
+                    [ipAddress:protected] => ::1
+                    [logger:protected] => CodeIgniter\Log\Logger Object
+                        (
+                            [logLevels:protected] => Array
+                                (
+                                    [emergency] => 1
+                                    [alert] => 2
+                                    [critical] => 3
+                                    [error] => 4
+                                    [warning] => 5
+                                    [notice] => 6
+                                    [info] => 7
+                                    [debug] => 8
+                                )
+
+                            [loggableLevels:protected] => Array
+                                (
+                                    [0] => emergency
+                                    [1] => alert
+                                    [2] => critical
+                                    [3] => error
+                                    [4] => warning
+                                    [5] => notice
+                                    [6] => info
+                                    [7] => debug
+                                    [8] => 
+                                )
+
+                            [filePermissions:protected] => 420
+                            [dateFormat:protected] => Y-m-d H:i:s
+                            [fileExt:protected] => 
+                            [handlers:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                        (
+                                            [handles:protected] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [dateFormat:protected] => Y-m-d H:i:s
+                                            [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                            [fileExtension:protected] => log
+                                            [filePermissions:protected] => 420
+                                        )
+
+                                )
+
+                            [handlerConfig:protected] => Array
+                                (
+                                    [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                        (
+                                            [handles] => Array
+                                                (
+                                                    [0] => critical
+                                                    [1] => alert
+                                                    [2] => emergency
+                                                    [3] => debug
+                                                    [4] => error
+                                                    [5] => info
+                                                    [6] => notice
+                                                    [7] => warning
+                                                )
+
+                                            [fileExtension] => 
+                                            [filePermissions] => 420
+                                            [path] => 
+                                        )
+
+                                )
+
+                            [logCache] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [level] => info
+                                            [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => view_profile called with ID: 9
+                                        )
+
+                                    [2] => Array
+                                        (
+                                            [level] => debug
+                                            [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1760202135
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+                                        )
+
+                                )
+
+                            [cacheLogs:protected] => 1
+                        )
+
+                    [fileHandle:protected] => Resource id #137
+                    [filePath:protected] => C:\xampp\htdocs\new-pro\writable\session/ci_session
+                    [fileNew:protected] => 
+                    [sessionIDRegex:protected] => [0-9a-v]{32}
+                )
+
+            [sessionDriverName:protected] => 
+            [sessionCookieName:protected] => ci_session
+            [sessionExpiration:protected] => 7200
+            [sessionSavePath:protected] => 
+            [sessionMatchIP:protected] => 
+            [sessionTimeToUpdate:protected] => 300
+            [sessionRegenerateDestroy:protected] => 
+            [cookie:protected] => CodeIgniter\Cookie\Cookie Object
+                (
+                    [prefix:protected] => 
+                    [name:protected] => ci_session
+                    [value:protected] => 
+                    [expires:protected] => 1760209344
+                    [path:protected] => /
+                    [domain:protected] => 
+                    [secure:protected] => 
+                    [httponly:protected] => 1
+                    [samesite:protected] => Lax
+                    [raw:protected] => 
+                )
+
+            [cookieDomain:protected] => 
+            [cookiePath:protected] => /
+            [cookieSecure:protected] => 
+            [cookieSameSite:protected] => lax
+            [sidRegexp:protected] => [0-9a-v]{32}
+            [config:protected] => Config\Session Object
+                (
+                    [driver] => CodeIgniter\Session\Handlers\FileHandler
+                    [cookieName] => ci_session
+                    [expiration] => 7200
+                    [savePath] => C:\xampp\htdocs\new-pro\writable\session
+                    [matchIP] => 
+                    [timeToUpdate] => 300
+                    [regenerateDestroy] => 
+                    [DBGroup] => 
+                )
+
+            [logger:protected] => CodeIgniter\Log\Logger Object
+                (
+                    [logLevels:protected] => Array
+                        (
+                            [emergency] => 1
+                            [alert] => 2
+                            [critical] => 3
+                            [error] => 4
+                            [warning] => 5
+                            [notice] => 6
+                            [info] => 7
+                            [debug] => 8
+                        )
+
+                    [loggableLevels:protected] => Array
+                        (
+                            [0] => emergency
+                            [1] => alert
+                            [2] => critical
+                            [3] => error
+                            [4] => warning
+                            [5] => notice
+                            [6] => info
+                            [7] => debug
+                            [8] => 
+                        )
+
+                    [filePermissions:protected] => 420
+                    [dateFormat:protected] => Y-m-d H:i:s
+                    [fileExt:protected] => 
+                    [handlers:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => CodeIgniter\Log\Handlers\FileHandler Object
+                                (
+                                    [handles:protected] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [dateFormat:protected] => Y-m-d H:i:s
+                                    [path:protected] => C:\xampp\htdocs\new-pro\writable\logs/
+                                    [fileExtension:protected] => log
+                                    [filePermissions:protected] => 420
+                                )
+
+                        )
+
+                    [handlerConfig:protected] => Array
+                        (
+                            [CodeIgniter\Log\Handlers\FileHandler] => Array
+                                (
+                                    [handles] => Array
+                                        (
+                                            [0] => critical
+                                            [1] => alert
+                                            [2] => emergency
+                                            [3] => debug
+                                            [4] => error
+                                            [5] => info
+                                            [6] => notice
+                                            [7] => warning
+                                        )
+
+                                    [fileExtension] => 
+                                    [filePermissions] => 420
+                                    [path] => 
+                                )
+
+                        )
+
+                    [logCache] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [level] => info
+                                    [msg] => Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+                                )
+
+                            [1] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => view_profile called with ID: 9
+                                )
+
+                            [2] => Array
+                                (
+                                    [level] => debug
+                                    [msg] => Session data: Array
+(
+    [__ci_last_regenerate] => 1760202135
+    [_ci_previous_url] => http://localhost/new-pro/public/view_profile/9
+    [username] => Pavithra Kannan
+    [fname] => Pavithra Kannan
+    [email] => pavithraakannann88@gmail.com
+    [user_id] => 8
+    [login] => 1
+    [token] => f6453310a6e20689a7ea98d0d8b32cc2
+)
+
+                                )
+
+                        )
+
+                    [cacheLogs:protected] => 1
+                )
+
+        )
+
+    [uri] => CodeIgniter\HTTP\SiteURI Object
+        (
+            [uriString:protected] => 
+            [baseURL:CodeIgniter\HTTP\URI:private] => 
+            [segments:protected] => Array
+                (
+                    [0] => view_profile
+                    [1] => 9
+                )
+
+            [scheme:protected] => http
+            [user:protected] => 
+            [password:protected] => 
+            [host:protected] => localhost
+            [port:protected] => 
+            [path:protected] => /new-pro/public/view_profile/9
+            [fragment:protected] => 
+            [query:protected] => Array
+                (
+                )
+
+            [defaultPorts:protected] => Array
+                (
+                    [http] => 80
+                    [https] => 443
+                    [ftp] => 21
+                    [sftp] => 22
+                )
+
+            [showPassword:protected] => 
+            [silent:protected] => 
+            [rawQueryString:protected] => 
+            [baseURL:CodeIgniter\HTTP\SiteURI:private] => CodeIgniter\HTTP\URI Object
+                (
+                    [uriString:protected] => 
+                    [baseURL:CodeIgniter\HTTP\URI:private] => 
+                    [segments:protected] => Array
+                        (
+                            [0] => new-pro
+                            [1] => public
+                        )
+
+                    [scheme:protected] => http
+                    [user:protected] => 
+                    [password:protected] => 
+                    [host:protected] => localhost
+                    [port:protected] => 
+                    [path:protected] => /new-pro/public/
+                    [fragment:protected] => 
+                    [query:protected] => Array
+                        (
+                        )
+
+                    [defaultPorts:protected] => Array
+                        (
+                            [http] => 80
+                            [https] => 443
+                            [ftp] => 21
+                            [sftp] => 22
+                        )
+
+                    [showPassword:protected] => 
+                    [silent:protected] => 
+                    [rawQueryString:protected] => 
+                )
+
+            [basePathWithoutIndexPage:CodeIgniter\HTTP\SiteURI:private] => /new-pro/public/
+            [indexPage:CodeIgniter\HTTP\SiteURI:private] => 
+            [baseSegments:CodeIgniter\HTTP\SiteURI:private] => Array
+                (
+                    [0] => new-pro
+                    [1] => public
+                )
+
+            [routePath:CodeIgniter\HTTP\SiteURI:private] => view_profile/9
+        )
+
+    [title] => View Profile
+    [user_id] => 8
+    [username] => Pavithra Kannan
+    [profile] => stdClass Object
+        (
+            [id] => 9
+            [user_id] => 9
+            [matrimony_id] => DIJS: 9
+            [name] => 
+            [fathername] => zxz
+            [mothername] => kangam
+            [mothername1] => 
+            [email] => pavithraakannann@gmail.com
+            [mobileno] => 0877859196
+            [gender] => Male
+            [education] => 10th
+            [city] => chennai
+            [password] => 
+            [placeofbirth] => 
+            [hours] => 0
+            [mintues] => 0
+            [shift] => 
+            [rasi] => Thulam (Libra)
+            [nachatiram] => vcffbvnbvn
+            [cast] => Aranadan
+            [gowthram] => vcbfnbghn
+            [skincolor] => Fair
+            [feet] => 10
+            [cm] => 0
+            [weight] => 52
+            [bloodgroup] => b-
+            [religion] => Hindu
+            [community] => 
+            [mothertongue] => vbcvbv
+            [materialstatus] => Unmarried
+            [willing] => 
+            [languagespeak] => 
+            [languagewrite] => 
+            [fatheroccupation] => BJBKB
+            [fatherlocation] => 
+            [motheroccupation] => BJBKM
+            [motherlocation] => 
+            [brothername] => 
+            [brotheroccupation] => 
+            [brotherlocation] => 
+            [sistername] => 
+            [sisteroccupation] => 
+            [sisterlocation] => 
+            [created_on] => 2025-08-20 11:11:29
+            [updated_on] => 2025-10-08 01:52:49
+            [age] => 4
+            [address] => 11/4 5th street padipudu nagar Anna nagar west extension 
+            [image] => 1755688289_0537cc439fe6236d98f1.jpg
+            [upload_secimage] => 1755687872_f46c52e53ed5c1416b38.jpg
+            [upload_thirdimage] => 1755687872_f46c52e53ed5c1416b38.jpg
+            [visibility] => Accepted
+            [fathername1] => 
+            [sub_caste] => cgcvhfgh
+            [asset] => Own Business
+            [assetdetail] => scsdcsd
+            [familytype] => Joint Family
+            [first_name] => Pavithra
+            [last_name] => Pavithra
+            [country] => India
+            [state] => Tamilnadu
+            [citizenship] => x cx cx cx 
+            [physcial_status] => Physically Challenged
+            [dob] => 2021-02-02
+            [education_detail] => sxzxc
+            [employed_in] => Business
+            [number_of_brothers] => 2
+            [number_of_brothers_married] => 
+            [number_of_sisters_married] => 
+            [number_of_sisters] => 2
+            [occupation] =>  10000
+            [company_business] => sadsc
+            [annual_income] => sdcds
+            [namaz_frequency] => sdcscdscdsz
+            [church_attendance] => scsdc
+            [upload_jadhagam] => 1755688289_7250ee98335d09981009.jpg
+            [upload_navamsam_kattam] => 1755688289_c178832d8dbbc704aa77.jpg
+        )
+
+    [userProfileId] => 8
+    [hasProfile] => 1
+)
+
+INFO - 2025-10-11 17:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-11 17:02:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-11 17:02:37 --> Mutual connections for user 8: Array
+(
+)
+
+DEBUG - 2025-10-11 17:02:37 --> Excluding profiles: Array
+(
+    [0] => 2
+    [1] => 4
+    [2] => 5
+    [3] => 9
+    [4] => 8
+)
+
+DEBUG - 2025-10-11 17:02:37 --> Total available profiles before filtering: 1
+DEBUG - 2025-10-11 17:02:37 --> Applied religious filters: Array
+(
+    [0] => Array
+        (
+            [namaz_frequency] => sdcscdscdsz
+        )
+
+    [1] => Array
+        (
+            [church_attendance] => scsdc
+        )
+
+    [2] => Array
+        (
+            [sub_caste] => cgcvhfgh
+        )
+
+    [3] => Array
+        (
+            [cast] => Brahmin – Iyengar
+        )
+
+)
+
+DEBUG - 2025-10-11 17:02:37 --> Showing 0 profiles after filtering
+INFO - 2025-10-11 17:03:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

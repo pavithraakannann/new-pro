@@ -32,11 +32,13 @@ class UserProfileManagement extends General
         $auth_users = new \App\Models\Authusers();
 
         // Use create_profile (profiles) joined with auth_users to get profile/user fields including gender
-        $Dataset = $create_profile
-            ->select('create_profile.*, auth_users.username as user_name, auth_users.email as user_email, create_profile.gender AS profile_gender, auth_users.telephone as user_phone')
-            ->join('auth_users', 'auth_users.id = create_profile.user_id', 'left')
-            ->orderBy('create_profile.id', 'DESC')
-            ->findAll();
+     $Dataset = $create_profile
+    ->select('create_profile.*, auth_users.id as user_id, auth_users.username as user_name, auth_users.email as user_email, create_profile.gender AS profile_gender, auth_users.telephone as user_phone')
+    ->join('auth_users', 'auth_users.id = create_profile.user_id', 'right')
+    ->orderBy('CASE WHEN create_profile.id IS NULL THEN 1 ELSE 0 END', 'ASC', false)  // Put users without profiles last
+    ->orderBy('create_profile.id', 'DESC')  // Then sort by profile ID
+    ->orderBy('auth_users.username', 'ASC')  // Finally sort by username
+    ->findAll();
 
         $this->data['title'] = "User Profile Management";
         $this->data['Dataset'] = $Dataset;
@@ -223,50 +225,198 @@ public function update_profile()
 }
 
 
-    public function download_pdf($id)
-    {
-        $userModel = new UserModel();
-        $profileModel = new Create_profile();
+  public function download_pdf($id = null)
+  {
+      try {
+          // Check if ID is provided
+          if (empty($id)) {
+              throw new \Exception('User ID is required');
+          }
+          
+          $userModel = new UserModel();
+          $profileModel = new Create_profile();
 
-        $data['user'] = $userModel->find($id);
-        $data['profile'] = $profileModel->where('user_id', $id)->first();
+          // Get user data
+          $user = $userModel->find($id);
+          if (!$user) {
+              return redirect()->back()->with('error', 'User not found.')->withInput();
+          }
+          
+          // Get profile data with relaxed conditions
+          $profile = $profileModel->where('user_id', $id)->first();
+          
+          // If no profile exists, create a minimal one with available user data
+          if (!$profile) {
+              $profile = (object)[
+                  'first_name' => $user->username ?? 'User',
+                  'last_name' => '',
+                  'matrimony_id' => 'N/A',
+                  'gender' => $user->gender ?? 'Not specified',
+                  'email' => $user->email ?? 'N/A',
+                  'telephone' => $user->telephone ?? 'N/A',
+                  'address' => 'Not specified',
+                  'city' => 'Not specified',
+                  'state' => 'Not specified',
+                  'country' => 'Not specified',
+                  'religion' => 'Not specified',
+                  'cast' => 'Not specified',
+                  'sub_caste' => 'Not specified',
+                  'education' => 'Not specified',
+                  'occupation' => 'Not specified',
+                  'employed_in' => 'Not specified',
+                  'annual_income' => 'Not specified',
+                  'dob' => $user->dob ?? 'N/A',
+                  'age' => $user->age ?? 'N/A'
+              ];
+          }
 
-        if ($data['user'] && $data['profile']) {
-            $pdf = new TCPDF(PDF_PAGE_ORIENTATION, PDF_UNIT, PDF_PAGE_FORMAT, true, 'UTF-8', false);
+          // Create new PDF document
+          $pdf = new TCPDF(PDF_PAGE_ORIENTATION, PDF_UNIT, PDF_PAGE_FORMAT, true, 'UTF-8', false);
 
-            // set document information
-            $pdf->SetCreator(PDF_CREATOR);
-            $pdf->SetAuthor('Your Application Name');
-            $pdf->SetTitle('User Profile - ' . $data['profile']->first_name);
-            $pdf->SetSubject('User Profile PDF');
+          // Set document information
+          $pdf->SetCreator(PDF_CREATOR);
+          $pdf->SetAuthor('SKY THIRUMANAM');
+          $pdf->SetTitle('Profile - ' . ($profile->first_name ?? '') . ' ' . ($profile->last_name ?? ''));
+          $pdf->SetSubject('Profile Information');
+          $pdf->SetKeywords('Profile, Matrimony, SKY THIRUMANAM');
 
-            // remove default header/footer
-            $pdf->setPrintHeader(false);
-            $pdf->setPrintFooter(false);
+          // Set default header data
+          $pdf->SetHeaderData('', 0, 'SKY THIRUMANAM', 'Profile Information');
 
-            // set auto page breaks
-            $pdf->SetAutoPageBreak(TRUE, PDF_MARGIN_BOTTOM);
+          // Set header and footer fonts
+          $pdf->setHeaderFont(Array(PDF_FONT_NAME_MAIN, '', PDF_FONT_SIZE_MAIN));
+          $pdf->setFooterFont(Array(PDF_FONT_NAME_DATA, '', PDF_FONT_SIZE_DATA));
 
-            // set image scale factor
-            $pdf->setImageScale(PDF_IMAGE_SCALE_RATIO);
+          // Set default monospaced font
+          $pdf->SetDefaultMonospacedFont(PDF_FONT_MONOSPACED);
 
-            // add a page
-            $pdf->AddPage();
+          // Set margins
+          $pdf->SetMargins(15, 15, 15);
+          $pdf->SetHeaderMargin(5);
+          $pdf->SetFooterMargin(10);
 
-            $html = view('admin/users/profile_pdf', $data);
+          // Set auto page breaks
+          $pdf->SetAutoPageBreak(TRUE, 15);
 
-            // output the HTML content
-            $pdf->writeHTML($html, true, false, true, false, '');
+          // Set image scale factor
+          $pdf->setImageScale(PDF_IMAGE_SCALE_RATIO);
 
-            // close and output PDF document
-            $this->response->setContentType('application/pdf');
-            $pdf->Output('profile_' . $id . '.pdf', 'I');
+          // Add a page
+          $pdf->AddPage();
 
-        } else {
-            return redirect()->to('admin/management/profile')->with('error', 'User not found.');
-        }
-    }
+          // Set font
+          $pdf->SetFont('helvetica', '', 10);
 
+          // Add profile image if exists
+          $imagePath = '';
+          if (!empty($profile->image) && file_exists(FCPATH . 'uploads/profiles/' . $profile->image)) {
+              $imagePath = FCPATH . 'uploads/profiles/' . $profile->image;
+          } elseif (!empty($user->image) && file_exists(FCPATH . 'uploads/profiles/' . $user->image)) {
+              $imagePath = FCPATH . 'uploads/profiles/' . $user->image;
+          }
+          
+          if ($imagePath && file_exists($imagePath)) {
+              $pdf->Image($imagePath, 15, 25, 40, 0, '', '', 'T', false, 300, '', false, false, 0, false, false, false);
+          }
+
+          // Profile Information
+          $html = '<h1 style="text-align:center;font-size:18px;margin-bottom:20px;">Profile Information</h1>';
+          $html .= '<table border="0.5" cellspacing="0" cellpadding="5" style="width:100%;font-size:10px;">';
+          
+          // Basic Information
+          $html .= '<tr><td colspan="2" style="background-color:#f2f2f2;font-weight:bold;"><strong>Basic Information</strong></td></tr>';
+          $html .= '<tr><td width="30%"><strong>Matrimony ID:</strong></td><td>' . ($profile->matrimony_id ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Name:</strong></td><td>' . ($profile->first_name ?? '') . ' ' . ($profile->last_name ?? '') . '</td></tr>';
+          $html .= '<tr><td><strong>Gender:</strong></td><td>' . ($profile->gender ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Date of Birth:</strong></td><td>' . ($profile->dob ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Age:</strong></td><td>' . ($profile->age ?? 'N/A') . '</td></tr>';
+          
+          // Contact Information
+          $html .= '<tr><td colspan="2" style="background-color:#f2f2f2;font-weight:bold;"><strong>Contact Information</strong></td></tr>';
+          $html .= '<tr><td><strong>Email:</strong></td><td>' . ($user->email ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Phone:</strong></td><td>' . ($user->telephone ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Address:</strong></td><td>' . ($profile->address ?? 'N/A') . ', ' . ($profile->city ?? '') . ', ' . ($profile->state ?? '') . ', ' . ($profile->country ?? '') . '</td></tr>';
+          
+          // Religion Details
+          $html .= '<tr><td colspan="2" style="background-color:#f2f2f2;font-weight:bold;"><strong>Religion Details</strong></td></tr>';
+          $html .= '<tr><td><strong>Religion:</strong></td><td>' . ($profile->religion ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Caste:</strong></td><td>' . ($profile->cast ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Sub Caste:</strong></td><td>' . ($profile->sub_caste ?? 'N/A') . '</td></tr>';
+          
+          // Education & Career
+          $html .= '<tr><td colspan="2" style="background-color:#f2f2f2;font-weight:bold;"><strong>Education & Career</strong></td></tr>';
+          $html .= '<tr><td><strong>Education:</strong></td><td>' . ($profile->education ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Occupation:</strong></td><td>' . ($profile->occupation ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Employed In:</strong></td><td>' . ($profile->employed_in ?? 'N/A') . '</td></tr>';
+          $html .= '<tr><td><strong>Annual Income:</strong></td><td>' . ($profile->annual_income ?? 'N/A') . '</td></tr>';
+          
+          $html .= '</table>';
+
+          // Add content to PDF
+          $pdf->writeHTML($html, true, false, true, false, '');
+          
+          // Add watermark
+          $pdf->SetFont('helvetica', 'B', 50);
+          $pdf->SetTextColor(230, 230, 230);
+          $pdf->SetXY(0, 0);
+          $pdf->Cell(0, $pdf->getPageHeight() / 2, 'SKY THIRUMANAM', 0, 1, 'C', 0, '', 0, false, 'T', 'M');
+          
+          // Reset font and color
+          $pdf->SetFont('helvetica', '', 10);
+          $pdf->SetTextColor(0, 0, 0);
+
+          // Add footer
+          $pdf->SetY(-15);
+          $pdf->SetFont('helvetica', 'I', 8);
+          $pdf->Cell(0, 10, 'Generated on ' . date('Y-m-d H:i:s') . ' | SKY THIRUMANAM', 0, false, 'C', 0, '', 0, false, 'T', 'M');
+
+          // Generate a safe filename
+          $filename = 'profile_' . 
+                     (!empty($profile->matrimony_id) ? $profile->matrimony_id : 
+                     (!empty($user->id) ? $user->id : 'user')) . '.pdf';
+          
+          // Generate a safe filename
+          $filename = 'profile_' . 
+                     (!empty($profile->matrimony_id) ? $profile->matrimony_id : 
+                     (!empty($user->id) ? $user->id : 'user')) . '.pdf';
+          
+          // Clear any previous output
+          if (ob_get_level()) {
+              ob_end_clean();
+          }
+          
+          // Set headers for PDF download
+          header('Content-Type: application/pdf');
+          header('Content-Disposition: attachment; filename="' . $filename . '"');
+          header('Content-Transfer-Encoding: binary');
+          header('Cache-Control: must-revalidate, post-check=0, pre-check=0');
+          header('Pragma: public');
+          
+          // Output PDF for download
+          $pdf->Output($filename, 'D');
+          exit();
+
+      } catch (\Exception $e) {
+          log_message('error', 'PDF Generation Error: ' . $e->getMessage() . ' - ' . $e->getTraceAsString());
+          
+
+          if (headers_sent($headerFile, $headerLine)) {
+              log_message('error', "Headers already sent in $headerFile on line $headerLine");
+              die("Error: Headers already sent in $headerFile on line $headerLine");
+          }
+          
+          // If it's an AJAX request, return JSON response
+          if ($this->request->isAJAX()) {
+              return $this->response->setJSON([
+                  'status' => 'error',
+                  'message' => 'Failed to generate PDF: ' . $e->getMessage()
+              ]);
+          }
+          
+          // Otherwise, redirect back with error message
+          return redirect()->back()->with('error', 'Failed to generate PDF: ' . $e->getMessage())->withInput();
+      }
+}
     public function update_status()
     {
         $create_profile = new Create_profile();
