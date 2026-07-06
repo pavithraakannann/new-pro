@@ -18,6 +18,26 @@
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
 }
 
+.floating-link {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    z-index: 9999;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.floating-link:hover {
+    transform: scale(1.1);
+}
+
+.floating-link img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
 /* WhatsApp icon in footer */
 .whatsapp-icon {
     color: #25D366;

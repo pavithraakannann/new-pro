@@ -56,10 +56,15 @@
       </div>
   </section>
 
-  <link rel="stylesheet" href="css/floating-whatsapp.css">
+  <link rel="stylesheet" href="<?= base_url('frontend/assets/css/floating-whatsapp.css') ?>">
   <div class="floating-whatsapp">
       <a href="https://wa.me/918925851528" target="_blank">
           <img src="<?= base_url('frontend/assets/images/social/whatsapp-icon.webp') ?>" alt="WhatsApp">
+      </a>
+  </div>
+  <div class="floating-link">
+      <a href="#!">
+          <img src="<?= base_url('frontend/assets/images/social/link-icon.png') ?>" alt="Link">
       </a>
   </div>
   <script>
